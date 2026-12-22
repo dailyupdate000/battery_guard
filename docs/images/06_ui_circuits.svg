@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Buzzer, LEDs, button, vibration switch, DIP switch, I2C</title>
+<rect width="1000" height="470" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">Buzzer (PB14)</text>
+<path d="M160 70V56M150 56H170" stroke="#c62828" stroke-width="1.8"/>
+<text x="160" y="51" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">5 V</text>
+<polyline points="160,70 160,85" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="140" y="85" width="40" height="34" rx="3" fill="#fff" stroke="#1b1b1b" stroke-width="1.6"/>
+<text x="160" y="107" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">BZ1</text>
+<text x="132" y="96" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">active 5 V</text>
+<text x="132" y="109" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">buzzer</text>
+<polyline points="160,119 160,155" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="160,75 230,75 230,87" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="75" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(230 120) rotate(-90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-25 0H-9M9 0H25"/><path d="M-9 -9L9 0L-9 9Z" fill="#fff"/><path d="M9 -9V9"/></g>
+<text x="240" y="124" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">1N4148</text>
+<polyline points="230,145 230,150 160,150" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="150" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(145 180) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-25 0H-5M-5 -13V13" /><path d="M-5 -6L15 -17V-25M-5 6L15 17V25"/><path d="M15 17L5 15L10 9Z" fill="#1b1b1b"/></g>
+<text x="172" y="200" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">MMBT3904</text>
+<polyline points="160,205 160,215" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M160 215V223M150 223H170M154 227H166M158 231H162" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<g transform="translate(70 180) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="70" y="170" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">1 k</text>
+<text x="36" y="184" font-size="12" text-anchor="end" fill="#1565c0" font-weight="bold">PB14</text>
+<polyline points="100,180 120,180" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108" cy="180" r="3.2" fill="#1b1b1b"/>
+<polyline points="108,180 108,195" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(108 225) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<path d="M108 255V263M98 263H118M102 267H114M106 271H110" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="96" y="230" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">100 k</text>
+<text x="330" y="28" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">LEDs (PB0 red, PB1 green)</text>
+<text x="366" y="74" font-size="12" text-anchor="end" fill="#1565c0" font-weight="bold">PB0</text>
+<g transform="translate(410 70) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="410" y="60" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">330 Ω</text>
+<g transform="translate(495 70) rotate(0)" stroke="#c62828" stroke-width="1.6" fill="none"><path d="M-25 0H-9M9 0H25"/><path d="M-9 -9L9 0L-9 9Z" fill="#fff"/><path d="M9 -9V9"/><path d="M0 -12L8 -20M4 -20H8V-16M7 -10L15 -18M11 -18H15V-14"/></g>
+<text x="495" y="92" font-size="10.5" text-anchor="middle" fill="#c62828" font-weight="normal">red</text>
+<polyline points="440,70 470,70" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,70 540,70 540,80" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 80V88M530 88H550M534 92H546M538 96H542" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="366" y="134" font-size="12" text-anchor="end" fill="#1565c0" font-weight="bold">PB1</text>
+<g transform="translate(410 130) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="410" y="120" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">330 Ω</text>
+<g transform="translate(495 130) rotate(0)" stroke="#2e7d32" stroke-width="1.6" fill="none"><path d="M-25 0H-9M9 0H25"/><path d="M-9 -9L9 0L-9 9Z" fill="#fff"/><path d="M9 -9V9"/><path d="M0 -12L8 -20M4 -20H8V-16M7 -10L15 -18M11 -18H15V-14"/></g>
+<text x="495" y="152" font-size="10.5" text-anchor="middle" fill="#2e7d32" font-weight="normal">green</text>
+<polyline points="440,130 470,130" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="520,130 540,130 540,140" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540 140V148M530 148H550M534 152H546M538 156H542" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="330" y="200" font-size="10.5" text-anchor="start" fill="#666666" font-weight="normal">high = on. PC13 = Blue Pill on-board LED (heartbeat, low = on).</text>
+<text x="640" y="28" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">Button (PA8), vibration switch (PA7)</text>
+<text x="676" y="79" font-size="12" text-anchor="end" fill="#1565c0" font-weight="bold">PA8</text>
+<polyline points="680,75 705,75" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(730 75) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-25 0H-12M12 0H25"/><circle cx="-10" cy="0" r="2.5" fill="#fff"/><circle cx="10" cy="0" r="2.5" fill="#fff"/><path d="M-12 -8H12M0 -8V-16M-6 -16H6"/></g>
+<polyline points="755,75 790,75 790,83" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M790 83V91M780 91H800M784 95H796M788 99H792" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="810" y="79" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">SW2 IP67 push button</text>
+<text x="676" y="149" font-size="12" text-anchor="end" fill="#1565c0" font-weight="bold">PA7</text>
+<polyline points="680,145 705,145" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(730 145) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-25 0H-12M12 0H25"/><circle cx="-10" cy="0" r="2.5" fill="#fff"/><circle cx="10" cy="0" r="2.5" fill="#fff"/><path d="M-12 -8H12M0 -8V-16M-6 -16H6"/></g>
+<polyline points="755,145 790,145 790,153" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M790 153V161M780 161H800M784 165H796M788 169H792" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="810" y="149" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">SW1 SW-18010P (option)</text>
+<text x="640" y="205" font-size="10.5" text-anchor="start" fill="#666666" font-weight="normal">internal pull-ups; switch to GND.</text>
+<text x="640" y="220" font-size="10.5" text-anchor="start" fill="#666666" font-weight="normal">short = mute, 3 s = clear (PA8). PA7 interrupt on falling edge.</text>
+<text x="20" y="290" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">DIP switch SW3 (10 positions, each to GND, ON = 1)</text>
+<rect x="30" y="330" width="520" height="70" rx="4" fill="#e53935" stroke="#b71c1c" stroke-width="1.4"/>
+<rect x="50" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="56" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="65" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">1</text>
+<text x="65" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PA6</text>
+<text x="65" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">chem</text>
+<text x="65" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 0</text>
+<rect x="100" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="106" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="115" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">2</text>
+<text x="115" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PA15</text>
+<text x="115" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">chem</text>
+<text x="115" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 1</text>
+<rect x="150" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="156" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="165" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">3</text>
+<text x="165" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB3</text>
+<text x="165" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">chem</text>
+<text x="165" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 2</text>
+<rect x="200" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="206" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="215" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">4</text>
+<text x="215" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB4</text>
+<text x="215" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="215" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 0</text>
+<rect x="250" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="256" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="265" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">5</text>
+<text x="265" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB5</text>
+<text x="265" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="265" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 1</text>
+<rect x="300" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="306" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="315" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">6</text>
+<text x="315" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB8</text>
+<text x="315" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="315" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 2</text>
+<rect x="350" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="356" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="365" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">7</text>
+<text x="365" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB9</text>
+<text x="365" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="365" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 3</text>
+<rect x="400" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="406" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="415" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">8</text>
+<text x="415" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB10</text>
+<text x="415" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="415" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 4</text>
+<rect x="450" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="456" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="465" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">9</text>
+<text x="465" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB11</text>
+<text x="465" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">cells</text>
+<text x="465" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">bit 5</text>
+<rect x="500" y="342" width="30" height="46" rx="2" fill="#fff" stroke="#b71c1c" stroke-width="1"/>
+<rect x="506" y="346" width="18" height="18" rx="1" fill="#424242" stroke="#424242" stroke-width="1"/>
+<text x="515" y="324" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">10</text>
+<text x="515" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="bold">PB15</text>
+<text x="515" y="431" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">long-life</text>
+<text x="515" y="444" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal"></text>
+<text x="560" y="340" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">ON</text>
+<text x="560" y="396" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">OFF</text>
+<text x="600" y="290" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">I2C bus (PB6 SCL, PB7 SDA)</text>
+<rect x="600" y="310" width="150" height="80" rx="4" fill="#7b1fa2" stroke="#4a148c" stroke-width="1.4"/>
+<text x="675" y="334" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">BME280</text>
+<text x="675" y="349" font-size="11" text-anchor="middle" fill="#fff" font-weight="normal">module</text>
+<text x="675" y="364" font-size="11" text-anchor="middle" fill="#fff" font-weight="normal">0x76 / 0x77</text>
+<rect x="780" y="310" width="150" height="80" rx="4" fill="#1976d2" stroke="#0d47a1" stroke-width="1.4"/>
+<text x="855" y="334" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">MPU-6050</text>
+<text x="855" y="349" font-size="11" text-anchor="middle" fill="#fff" font-weight="normal">GY-521 (option)</text>
+<text x="855" y="364" font-size="11" text-anchor="middle" fill="#fff" font-weight="normal">0x68 / 0x69</text>
+<text x="600" y="412" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">VIN/VCC → 3.3 V, GND → GND, SCL → PB6, SDA → PB7.</text>
+<text x="600" y="426" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">4.7 k pull-ups to 3.3 V (usually on the modules; with both</text>
+<text x="600" y="440" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">modules the parallel value must stay above about 2 k). Cable &lt; 30 cm.</text>
+<text x="992" y="462" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Buzzer, LEDs, button, vibration switch, DIP switch, I2C - tools/gen_diagrams.py</text>
+</svg>

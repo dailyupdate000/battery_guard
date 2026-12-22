@@ -1,0 +1,31 @@
+Pin,Direction,Signal,Connects to,Electrical notes
+PA0,analog,VBAT,battery divider midpoint,100 nF to GND at the pin; ADC channel 0
+PA1,analog,VCHG,charger divider midpoint,100 nF; ADC channel 1
+PA2,analog,ICHG,INA180 OUT,ADC channel 2
+PA3,analog,NTC1,NTC1 + 10 k to 3V3,100 nF; ADC channel 3
+PA4,analog,NTC2,NTC2 + 10 k to 3V3,100 nF; ADC channel 4
+PA5,analog,WATER,water probe + 1 M to 3V3,100 nF; ADC channel 5
+PA6,input pull-up,DIP bit 0,DIP switch 1 to GND,chemistry bit 0
+PA7,input pull-up + EXTI,SHOCK,vibration switch to GND,falling edge interrupt
+PA8,input pull-up,BUTTON,push button to GND,short = mute; 3 s = clear
+PA9,USART1 TX,CONSOLE TX,adapter RX,115200 8N1
+PA10,USART1 RX,CONSOLE RX,adapter TX,
+PA13,SWDIO,SWD,ST-Link SWDIO,
+PA14,SWCLK,SWD,ST-Link SWCLK,
+PA15,input pull-up,DIP bit 1,DIP switch 2,JTAG disabled to free this pin
+PB0,output,LED RED,330 Ohm + LED to GND,high = on
+PB1,output,LED GREEN,330 Ohm + LED to GND,high = on
+PB3,input pull-up,DIP bit 2,DIP switch 3,
+PB4,input pull-up,DIP bit 3,DIP switch 4,cells bit 0
+PB5,input pull-up,DIP bit 4,DIP switch 5,cells bit 1
+PB6,I2C1 SCL,SCL,BME280 / MPU-6050,4.7 k pull-up to 3V3
+PB7,I2C1 SDA,SDA,BME280 / MPU-6050,4.7 k pull-up to 3V3
+PB8,input pull-up,DIP bit 5,DIP switch 6,cells bit 2
+PB9,input pull-up,DIP bit 6,DIP switch 7,cells bit 3
+PB10,input pull-up,DIP bit 7,DIP switch 8,cells bit 4
+PB11,input pull-up,DIP bit 8,DIP switch 9,cells bit 5
+PB12,output,CHG_EN,Q3 base via 1 k (100 k to GND),high = charger switch ON
+PB13,output,LOAD_EN,load switch driver (option),high = load ON
+PB14,output,BUZZER,NPN base via 1 k,high = sound
+PB15,input pull-up,DIP bit 9,DIP switch 10,long-life mode
+PC13,output,HEARTBEAT,Blue Pill on-board LED,low = on

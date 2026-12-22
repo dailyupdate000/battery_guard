@@ -1,0 +1,21 @@
+Battery Guardian carrier PCB: 85 parts (72 fitted by default, 13 options), 66 nets, 258 connected pads, 26 footprints
+DXF: 61 entities, outline closed (8 end points, each shared by 2 segments): True
+Checks: every node resolves to an existing pad; no pad in two nets; every pad on a net or listed as no-connect; all 27 firmware pins connected; 26 circuit rules.
+
+Findings (empty = none):
+  none
+
+Deliberately open pads:
+  J10.5: GY-521 XDA / XCL / AD0 / INT not used
+  J10.6: GY-521 XDA / XCL / AD0 / INT not used
+  J10.7: GY-521 XDA / XCL / AD0 / INT not used
+  J10.8: GY-521 XDA / XCL / AD0 / INT not used
+  U1.1: VB: VBAT pin, not used
+  U1.17: R: reset (Blue Pill has its own button)
+  U1.2: C13: on-board heartbeat LED only
+  U1.3: C14: 32 kHz crystal
+  U1.32: A12: USB D+ (USB not used)
+  U1.33: A11: USB D- (USB not used)
+  U1.4: C15: 32 kHz crystal
+  U2.6: PGOOD not used
+  U5.7: LM393 2OUT (spare channel)

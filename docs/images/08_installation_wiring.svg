@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="700" viewBox="0 0 1060 700" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Installation wiring (charger, guardian, battery, loads)</title>
+<rect width="1060" height="700" fill="#ffffff"/>
+<text x="20" y="30" font-size="16" text-anchor="start" fill="#2e7d32" font-weight="bold">Correct installation</text>
+<polyline points="20,140 70,140" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="128" font-size="11" text-anchor="start" fill="#666666" font-weight="normal">mains</text>
+<rect x="70" y="95" width="150" height="110" rx="10" fill="#eceff1" stroke="#263238" stroke-width="2"/>
+<text x="145" y="135" font-size="11.5" text-anchor="middle" fill="#1b1b1b" font-weight="bold">CHARGER</text>
+<text x="145" y="151" font-size="11.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">matching the battery</text>
+<text x="145" y="167" font-size="11.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">type and voltage</text>
+<rect x="330" y="60" width="300" height="250" rx="12" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.5"/>
+<text x="480" y="84" font-size="13" text-anchor="middle" fill="#1565c0" font-weight="bold">BATTERY GUARDIAN (IP65 box)</text>
+<rect x="350" y="100" width="120" height="70" rx="4" fill="#fff" stroke="#1565c0" stroke-width="1.2"/>
+<text x="410" y="125" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">CHARGER</text>
+<text x="410" y="139" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">connector J1</text>
+<text x="410" y="153" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">(XT60/Anderson)</text>
+<rect x="490" y="100" width="120" height="70" rx="4" fill="#fff" stroke="#1565c0" stroke-width="1.2"/>
+<text x="550" y="125" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">BATTERY</text>
+<text x="550" y="139" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">connector J2</text>
+<text x="550" y="153" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">(keyed)</text>
+<rect x="350" y="185" width="260" height="54" rx="4" fill="#fff" stroke="#1565c0" stroke-width="1.2"/>
+<text x="480" y="205" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">switch + shunt + Blue Pill + sensors</text>
+<text x="480" y="219" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">LEDs and button on the lid</text>
+<rect x="350" y="250" width="120" height="44" rx="4" fill="#fff" stroke="#1565c0" stroke-width="1.2"/>
+<text x="410" y="268" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">LOAD connector J3</text>
+<text x="410" y="282" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">(option, PB13)</text>
+<rect x="490" y="250" width="120" height="44" rx="4" fill="#fff" stroke="#1565c0" stroke-width="1.2"/>
+<text x="550" y="268" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">sensor cable</text>
+<text x="550" y="282" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">NTC1, NTC2, TH1</text>
+<polyline points="220,125 290,125 290,120 350,120" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="220,165 290,165 290,150 350,150" fill="none" stroke="#263238" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(262 125) rotate(0)" stroke="#c62828" stroke-width="1.6" fill="none"><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-30 0H30"/></g>
+<text x="262" y="113" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">F1</text>
+<text x="226" y="190" font-size="10.5" text-anchor="start" fill="#666666" font-weight="normal">charger lead</text>
+<rect x="780" y="110" width="220" height="160" rx="8" fill="#37474f" stroke="#263238" stroke-width="2"/>
+<rect x="810" y="94" width="30" height="16" rx="2" fill="#212121" stroke="#000" stroke-width="1.4"/>
+<rect x="940" y="94" width="30" height="16" rx="2" fill="#c62828" stroke="#8e0000" stroke-width="1.4"/>
+<text x="825" y="132" font-size="18" text-anchor="middle" fill="#fff" font-weight="bold">−</text>
+<text x="955" y="132" font-size="18" text-anchor="middle" fill="#ff8a80" font-weight="bold">+</text>
+<text x="890" y="180" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">BATTERY</text>
+<text x="890" y="198" font-size="12" text-anchor="middle" fill="#fff" font-weight="normal">(lithium: with its own BMS)</text>
+<polyline points="610,120 700,120 700,26 955,26 955,30" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(955 60) rotate(90)" stroke="#c62828" stroke-width="1.6" fill="none"><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-30 0H30"/></g>
+<polyline points="955,90 955,94" fill="none" stroke="#c62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="940" y="52" font-size="10.5" text-anchor="end" fill="#c62828" font-weight="bold">F2 ≤ 20 cm from</text>
+<text x="940" y="65" font-size="10.5" text-anchor="end" fill="#c62828" font-weight="bold">the + terminal</text>
+<polyline points="610,150 740,150 740,76 825,76 825,94" fill="none" stroke="#263238" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="640" y="192" font-size="10.5" text-anchor="start" fill="#263238" font-weight="bold">battery −: the ONLY</text>
+<text x="640" y="205" font-size="10.5" text-anchor="start" fill="#263238" font-weight="normal">connection between</text>
+<text x="640" y="218" font-size="10.5" text-anchor="start" fill="#263238" font-weight="normal">the two "−" sides</text>
+<polyline points="530,294 530,340 820,340 820,270" fill="none" stroke="#e65100" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polyline points="550,294 550,330 880,330 880,270" fill="none" stroke="#e65100" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polyline points="570,294 570,320 950,320 950,270" fill="none" stroke="#e65100" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<text x="560" y="362.0" font-size="10.5" text-anchor="start" fill="#e65100" font-weight="normal">NTC1 middle of the pack · NTC2 hottest spot (terminals) · TH1 thermostat, glued to the cells</text>
+<rect x="330" y="400" width="300" height="70" rx="8" fill="#fff8e1" stroke="#c9b26b" stroke-width="1.5"/>
+<text x="480" y="422" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="bold">LOADS (lamp, inverter, …)</text>
+<text x="480" y="437" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">on J3 (load switch), or directly at the</text>
+<text x="480" y="452" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">battery terminals with their own fuse</text>
+<polyline points="390,294 390,400" fill="none" stroke="#c62828" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430,294 430,400" fill="none" stroke="#263238" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="20" y="240" width="290" height="170" rx="6" fill="#fff8e1" stroke="#c9b26b" stroke-width="1"/>
+<text x="30" y="258" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">Connection order</text>
+<text x="30" y="273" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">1  battery → guardian (charger unplugged)</text>
+<text x="30" y="288" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">2  wait ≈ 2 s: green short flash every 3 s</text>
+<text x="30" y="303" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">3  plug the charger into J1 (switch is OFF:</text>
+<text x="30" y="318" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">    no spark at the plug)</text>
+<text x="30" y="333" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">4  switch the charger ON at the mains</text>
+<text x="30" y="348" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">End: mains OFF first, then unplug.</text>
+<text x="30" y="363" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">Laptop on the console while charging:</text>
+<text x="30" y="378" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">run it on battery or use an isolated adapter.</text>
+<text x="20" y="520" font-size="16" text-anchor="start" fill="#c62828" font-weight="bold">Do NOT</text>
+<rect x="20" y="535" width="245" height="110" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.4"/>
+<path d="M32 548L56 572M56 548L32 572" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="66" y="565" font-size="12" text-anchor="start" fill="#c62828" font-weight="bold">second "−" path</text>
+<text x="34" y="592" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">charger − also joined to battery −</text>
+<text x="34" y="607" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">(chassis, bus bar, earthed laptop):</text>
+<text x="34" y="622" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">current bypasses the shunt</text>
+<rect x="280" y="535" width="245" height="110" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.4"/>
+<path d="M292 548L316 572M316 548L292 572" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="326" y="565" font-size="12" text-anchor="start" fill="#c62828" font-weight="bold">load on the charger side</text>
+<text x="294" y="592" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">the load loses power every time</text>
+<text x="294" y="607" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">the guardian opens the switch</text>
+<rect x="540" y="535" width="245" height="110" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.4"/>
+<path d="M552 548L576 572M576 548L552 572" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="586" y="565" font-size="12" text-anchor="start" fill="#c62828" font-weight="bold">fuse far from the battery</text>
+<text x="554" y="592" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">the wire between battery and</text>
+<text x="554" y="607" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">fuse is unprotected</text>
+<rect x="800" y="535" width="245" height="110" rx="8" fill="#ffebee" stroke="#c62828" stroke-width="1.4"/>
+<path d="M812 548L836 572M836 548L812 572" stroke="#c62828" stroke-width="4" stroke-linecap="round"/>
+<text x="846" y="565" font-size="12" text-anchor="start" fill="#c62828" font-weight="bold">solar controller / alternator</text>
+<text x="814" y="592" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">not supported in v1</text>
+<text x="814" y="607" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">(see docs/09 §3)</text>
+<text x="20" y="672" font-size="11" text-anchor="start" fill="#666666" font-weight="normal">More: docs/09_charger_connection.md (where it goes, wiring mistakes, which chargers work).</text>
+<text x="1052" y="692" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Installation wiring (charger, guardian, battery, loads) - tools/gen_diagrams.py</text>
+</svg>

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="660" viewBox="0 0 1040 660" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Block diagram</title>
+<rect width="1040" height="660" fill="#ffffff"/>
+<rect x="20" y="60" width="130" height="130" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="85.0" y="105.2" font-size="13" text-anchor="middle" fill="#1b1b1b" font-weight="bold">CHARGER</text>
+<text x="85.0" y="121.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">CC/CV, correct</text>
+<text x="85.0" y="137.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">type and voltage</text>
+<text x="85.0" y="153.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">for the battery</text>
+<text x="140" y="94" font-size="14" text-anchor="middle" fill="#c62828" font-weight="bold">+</text>
+<text x="140" y="154" font-size="14" text-anchor="middle" fill="#263238" font-weight="bold">−</text>
+<g transform="translate(195 100) rotate(0)" stroke="#c62828" stroke-width="1.6" fill="none"><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-30 0H30"/></g>
+<text x="195" y="88" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">F1</text>
+<polyline points="150,100 165,100" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="225,100 290,100" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="290" y="62" width="190" height="76" rx="6" fill="#fdecea" stroke="#c62828" stroke-width="1.4"/>
+<text x="385.0" y="81.35" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">CHARGER SWITCH</text>
+<text x="385.0" y="96.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">Q1 + Q2 back to back</text>
+<text x="385.0" y="111.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">VOM1271 gate driver</text>
+<text x="385.0" y="126.35" font-size="11" text-anchor="middle" fill="#1565c0" font-weight="normal">◄ PB12 CHG_EN</text>
+<polyline points="480,100 550,100" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(580 100) rotate(0)" stroke="#c62828" stroke-width="1.6" fill="none"><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-30 0H30"/></g>
+<text x="580" y="88" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">F2 (at the battery)</text>
+<polyline points="610,100 670,100" fill="none" stroke="#c62828" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="670" y="50" width="140" height="150" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="740.0" y="89.2" font-size="13" text-anchor="middle" fill="#1b1b1b" font-weight="bold">BATTERY</text>
+<text x="740.0" y="105.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">lithium: own BMS</text>
+<text x="740.0" y="121.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">lead-acid: vented</text>
+<text x="740.0" y="137.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal"></text>
+<text x="740.0" y="153.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">NTC1, NTC2 and</text>
+<text x="740.0" y="169.2" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">TH1 glued on it</text>
+<text x="682" y="94" font-size="14" text-anchor="middle" fill="#c62828" font-weight="bold">+</text>
+<text x="682" y="154" font-size="14" text-anchor="middle" fill="#263238" font-weight="bold">−</text>
+<polyline points="150,160 290,160" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="290" y="144" width="190" height="32" rx="6" fill="#eceff1" stroke="#263238" stroke-width="1.4"/>
+<text x="385.0" y="163.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">SHUNT 5 mΩ + INA180 ► PA2</text>
+<polyline points="480,160 670,160" fill="none" stroke="#263238" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="160" r="3.2" fill="#263238"/>
+<text x="526" y="176" font-size="11" text-anchor="start" fill="#263238" font-weight="normal">GND = battery −</text>
+<rect x="860" y="60" width="160" height="70" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="940.0" y="83.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">LOADS</text>
+<text x="940.0" y="98.85" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">on the battery side,</text>
+<text x="940.0" y="113.85" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">or via load switch PB13</text>
+<polyline points="810,85 860,85" fill="none" stroke="#c62828" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="810,115 860,115" fill="none" stroke="#263238" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="760,50 760,42 420,42 420,62" fill="none" stroke="#e65100" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="420.0,62.0 424.5,52.0 415.5,52.0" fill="#e65100"/>
+<text x="590" y="37" font-size="11" text-anchor="middle" fill="#e65100" font-weight="normal">TH1 70 °C thermostat (on the battery) in series with the driver LED</text>
+<polyline points="990,262 1025,262 1025,22 340,22 340,62" fill="none" stroke="#6a1b9a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="340.0,62.0 344.5,52.0 335.5,52.0" fill="#6a1b9a"/>
+<text x="680" y="17" font-size="11" text-anchor="middle" fill="#6a1b9a" font-weight="normal">hardware over-voltage: LM393 output pulls Q3 base low = switch OFF</text>
+<circle cx="250" cy="100" r="3.2" fill="#c62828"/>
+<path d="M250 100V154a6 6 0 0 1 0 12V215" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<circle cx="520" cy="100" r="3.2" fill="#c62828"/>
+<path d="M520 100V154a6 6 0 0 1 0 12V215" fill="none" stroke="#c62828" stroke-width="1.8"/>
+<polyline points="205,215 430,215" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="215" r="3.2" fill="#c62828"/>
+<polyline points="520,215 890,215" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="520" cy="215" r="3.2" fill="#c62828"/>
+<polyline points="205,215 205,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="205.0,235.0 209.5,225.0 200.5,225.0" fill="#c62828"/>
+<polyline points="430,215 430,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="430.0,235.0 434.5,225.0 425.5,225.0" fill="#c62828"/>
+<polyline points="545,215 545,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="545.0,235.0 549.5,225.0 540.5,225.0" fill="#c62828"/>
+<polyline points="690,215 690,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="690.0,235.0 694.5,225.0 685.5,225.0" fill="#c62828"/>
+<polyline points="890,215 890,235" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="890.0,235.0 894.5,225.0 885.5,225.0" fill="#c62828"/>
+<circle cx="545" cy="215" r="3.2" fill="#c62828"/>
+<circle cx="690" cy="215" r="3.2" fill="#c62828"/>
+<text x="437" y="230" font-size="10.5" text-anchor="start" fill="#c62828" font-weight="normal">D1</text>
+<text x="552" y="230" font-size="10.5" text-anchor="start" fill="#c62828" font-weight="normal">D2, JP1</text>
+<rect x="140" y="236" width="130" height="52" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="205.0" y="258.35" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">charger divider</text>
+<text x="205.0" y="273.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">► PA1 (VCHG)</text>
+<rect x="380" y="236" width="200" height="52" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="480.0" y="258.35" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">POWER SUPPLY</text>
+<text x="480.0" y="273.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">diode-OR, LM5164 → 5 V</text>
+<rect x="610" y="236" width="160" height="52" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="690.0" y="258.35" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">battery divider</text>
+<text x="690.0" y="273.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">► PA0 (VBAT)</text>
+<rect x="790" y="236" width="200" height="52" rx="6" fill="#f3e5f5" stroke="#6a1b9a" stroke-width="1.4"/>
+<text x="890.0" y="258.35" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">HW OVER-VOLTAGE</text>
+<text x="890.0" y="273.35" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal">LM393 + TL431</text>
+<rect x="380" y="340" width="280" height="190" rx="6" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
+<text x="520" y="368" font-size="12" text-anchor="middle" fill="#1565c0" font-weight="bold">STM32F103C8 "Blue Pill"</text>
+<text x="520" y="386" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">or STM32F429 (same pins)</text>
+<text x="520" y="404" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal"></text>
+<text x="520" y="422" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">protection engine every 100 ms</text>
+<text x="520" y="440" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">fault latch + statistics in flash</text>
+<text x="520" y="458" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="normal">serial console 115200 8N1</text>
+<polyline points="205,288 205,316 420,316 420,340" fill="none" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="420.0,340.0 424.5,330.0 415.5,330.0" fill="#1565c0"/>
+<polyline points="480,288 480,340" fill="none" stroke="#c62828" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="480.0,340.0 484.5,330.0 475.5,330.0" fill="#c62828"/>
+<text x="486" y="322" font-size="11" text-anchor="start" fill="#c62828" font-weight="normal">5 V</text>
+<polyline points="690,288 690,316 620,316 620,340" fill="none" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620.0,340.0 624.5,330.0 615.5,330.0" fill="#1565c0"/>
+<rect x="20" y="360" width="250" height="34" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="145.0" y="380.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">NTC1, NTC2 on the battery</text>
+<polyline points="270,377 380,377" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.0,377.0 370.0,372.5 370.0,381.5" fill="#1565c0"/>
+<text x="325" y="372" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PA3, PA4</text>
+<rect x="20" y="404" width="250" height="34" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="145.0" y="424.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">water probe (box bottom)</text>
+<polyline points="270,421 380,421" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.0,421.0 370.0,416.5 370.0,425.5" fill="#1565c0"/>
+<text x="325" y="416" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PA5</text>
+<rect x="20" y="448" width="250" height="34" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="145.0" y="468.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">BME280 air T / RH / pressure</text>
+<polyline points="270,465 380,465" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.0,465.0 370.0,460.5 370.0,469.5" fill="#1565c0"/>
+<text x="325" y="460" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">I2C PB6/PB7</text>
+<rect x="20" y="492" width="250" height="34" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="145.0" y="512.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">MPU-6050 impact/fall/tilt</text>
+<polyline points="270,509 380,509" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.0,509.0 370.0,504.5 370.0,513.5" fill="#1565c0"/>
+<text x="325" y="504" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">I2C PB6/PB7</text>
+<rect x="20" y="536" width="250" height="34" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="145.0" y="556.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">vibration switch (option)</text>
+<polyline points="270,553 380,553" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="380.0,553.0 370.0,548.5 370.0,557.5" fill="#1565c0"/>
+<text x="325" y="548" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PA7</text>
+<rect x="770" y="352" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="370.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">buzzer (active 5 V, via NPN)</text>
+<polyline points="660,367 770,367" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="770.0,367.0 760.0,362.5 760.0,371.5" fill="#1565c0"/>
+<text x="715" y="362" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PB14</text>
+<rect x="770" y="392" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="410.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">red / green LED</text>
+<polyline points="660,407 770,407" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="770.0,407.0 760.0,402.5 760.0,411.5" fill="#1565c0"/>
+<text x="715" y="402" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PB0 / PB1</text>
+<rect x="770" y="432" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="450.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">button: mute / 3 s clear</text>
+<polyline points="660,447 770,447" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,447 660,447" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660.0,447.0 670.0,451.5 670.0,442.5" fill="#1565c0"/>
+<text x="715" y="442" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PA8</text>
+<rect x="770" y="472" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="490.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">DIP switch ×10</text>
+<polyline points="660,487 770,487" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="770,487 660,487" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="660.0,487.0 670.0,491.5 670.0,482.5" fill="#1565c0"/>
+<text x="715" y="482" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">10 pins</text>
+<rect x="770" y="512" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="530.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">USB-UART console</text>
+<polyline points="660,527 770,527" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="770.0,527.0 760.0,522.5 760.0,531.5" fill="#1565c0"/>
+<text x="715" y="522" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PA9 / PA10</text>
+<rect x="770" y="552" width="250" height="30" rx="6" fill="#f4f6f9" stroke="#1b1b1b" stroke-width="1.4"/>
+<text x="895.0" y="570.85" font-size="12" text-anchor="middle" fill="#1b1b1b" font-weight="bold">load switch (option)</text>
+<polyline points="660,567 770,567" fill="none" stroke="#1565c0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="770.0,567.0 760.0,562.5 760.0,571.5" fill="#1565c0"/>
+<text x="715" y="562" font-size="10.5" text-anchor="middle" fill="#1565c0" font-weight="normal">PB13</text>
+<text x="20" y="600" font-size="11" text-anchor="start" fill="#666666" font-weight="normal">Red = charger / battery "+"   dark = "−" / GND   blue = signals   dashed = hardware cut-offs that work without the MCU</text>
+<text x="20" y="620" font-size="11" text-anchor="start" fill="#666666" font-weight="normal">Details: docs/04_hardware_guide.md §1 and §4. Values: hardware/bom.csv.</text>
+<text x="1032" y="652" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Block diagram - tools/gen_diagrams.py</text>
+</svg>

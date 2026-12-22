@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Hardware over-voltage cut-off (U5 LM393, U6 TL431)</title>
+<rect width="980" height="470" fill="#ffffff"/>
+<g transform="translate(500 220) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 -35V35L35 0Z" fill="#fff"/><path d="M-50 -15H-30M-50 15H-30M35 0H55"/><path d="M0 -19V-45M0 19V45"/><path d="M-24 -15H-16M-24 15H-16M-20 11V19"/></g>
+<text x="545" y="185" font-size="12" text-anchor="start" fill="#1b1b1b" font-weight="bold">U5A LM393</text>
+<text x="445" y="200" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">2</text>
+<text x="445" y="230" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">3</text>
+<text x="548" y="214" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">1</text>
+<text x="508" y="186" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">8</text>
+<text x="508" y="262" font-size="9.5" text-anchor="middle" fill="#666666" font-weight="normal">4</text>
+<polyline points="500,175 500,130" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500 130V116M490 116H510" stroke="#c62828" stroke-width="1.8"/>
+<text x="500" y="111" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">5 V</text>
+<polyline points="500,265 500,275" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500 275V283M490 283H510M494 287H506M498 291H502" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<circle cx="60" cy="320" r="4.5" fill="#fff" stroke="#c62828" stroke-width="1.8"/>
+<text x="52" y="306" font-size="12" text-anchor="start" fill="#c62828" font-weight="bold">BATTERY +</text>
+<g transform="translate(150 320) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="150" y="344" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">R10 = R_a (table)</text>
+<polyline points="60,320 120,320" fill="none" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,320 260,320 400,320 400,205 450,205" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="260" cy="320" r="3.2" fill="#1b1b1b"/>
+<polyline points="260,320 260,340" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(260 370) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="274" y="366" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">R11 = R_b</text>
+<text x="274" y="379" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">10 k 1 %</text>
+<path d="M260 400V408M250 408H270M254 412H266M258 416H262" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<path d="M330 70V56M320 56H340" stroke="#c62828" stroke-width="1.8"/>
+<text x="330" y="51" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">5 V</text>
+<g transform="translate(330 100) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="316" y="96" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">R9</text>
+<text x="316" y="109" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">1 k</text>
+<polyline points="330,130 330,160" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="150" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(330 190) rotate(0)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M0 -30V-8M0 8V30"/><path d="M-10 8H10L0 -8Z" fill="#fff"/><path d="M-10 -8H10V-3"/><path d="M-30 0H-5"/></g>
+<text x="344" y="200" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">U6 TL431B</text>
+<text x="344" y="213" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">2.495 V</text>
+<polyline points="300,190 290,190 290,150 330,150" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,220 330,230" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 230V238M320 238H340M324 242H336M328 246H332" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<polyline points="330,150 420,150 420,235 450,235" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="555,220 700,220" fill="none" stroke="#6a1b9a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="700.0,220.0 690.0,215.5 690.0,224.5" fill="#6a1b9a"/>
+<text x="560" y="244" font-size="11" text-anchor="start" fill="#6a1b9a" font-weight="bold">to Q3 base (charger switch, docs/04 §4.5)</text>
+<text x="560" y="259" font-size="11" text-anchor="start" fill="#6a1b9a" font-weight="normal">open collector: LOW = switch OFF</text>
+<rect x="600" y="30" width="360" height="140" rx="6" fill="#fff8e1" stroke="#c9b26b" stroke-width="1"/>
+<text x="610" y="48" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">Trip voltage</text>
+<text x="610" y="63" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">V_trip = 2.495 V × (1 + R_a / R_b)</text>
+<text x="610" y="78" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">R_a = 10 k × (V_trip / 2.495 − 1)</text>
+<text x="610" y="93" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">about 3 % above the firmware latch (v_max × cells),</text>
+<text x="610" y="108" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">so the firmware normally acts first.</text>
+<text x="610" y="123" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">No hysteresis: chatter near the trip point is expected.</text>
+<rect x="600" y="274" width="360" height="160" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="610" y="290" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">Battery</text>
+<text x="770" y="290" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">trip</text>
+<text x="860" y="290" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">R_a (E96)</text>
+<text x="610" y="312" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">3S Li-ion</text>
+<text x="770" y="312" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">13.1 V</text>
+<text x="860" y="312" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">42.2 k</text>
+<text x="610" y="334" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">4S LiFePO4</text>
+<text x="770" y="334" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">15.5 V</text>
+<text x="860" y="334" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">52.3 k</text>
+<text x="610" y="356" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">12 V AGM</text>
+<text x="770" y="356" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">16.1 V</text>
+<text x="860" y="356" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">54.9 k</text>
+<text x="610" y="378" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">24 V AGM</text>
+<text x="770" y="378" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">32.1 V</text>
+<text x="860" y="378" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">118 k</text>
+<text x="610" y="400" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">7S Li-ion</text>
+<text x="770" y="400" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">30.6 V</text>
+<text x="860" y="400" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">113 k</text>
+<text x="610" y="422" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">20S Li-ion</text>
+<text x="770" y="422" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">87.5 V</text>
+<text x="860" y="422" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">2 × 169 k</text>
+<rect x="20" y="420" width="540" height="36" rx="6" fill="#fff8e1" stroke="#c9b26b" stroke-width="1"/>
+<text x="30" y="438" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">Spare channel U5B: IN+ to GND, IN− to VREF (output low, not connected).</text>
+<text x="972" y="462" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Hardware over-voltage cut-off (U5 LM393, U6 TL431) - tools/gen_diagrams.py</text>
+</svg>

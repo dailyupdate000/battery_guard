@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Measurement circuits (dividers, current, NTC, water)</title>
+<rect width="1000" height="640" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">A. Voltage dividers (same values on both)</text>
+<circle cx="90" cy="60" r="4.5" fill="#fff" stroke="#c62828" stroke-width="1.8"/>
+<text x="100" y="56" font-size="11" text-anchor="start" fill="#c62828" font-weight="bold">BATTERY +</text>
+<polyline points="90,60 90,75" fill="none" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(90 105) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="76" y="100.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">R_top</text>
+<polyline points="90,135 90,185" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="160" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(90 215) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="76" y="210.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">R_bottom</text>
+<path d="M90 245V253M80 253H100M84 257H96M88 261H92" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<polyline points="90,160 220,160" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="160" cy="160" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(160 180) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-20 0H-4M4 0H20"/><path d="M-4 -12V12M4 -12V12" stroke-width="2.4"/></g>
+<path d="M160 200V208M150 208H170M154 212H166M158 216H162" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="170" y="196" font-size="10" text-anchor="start" fill="#1b1b1b" font-weight="normal">100 nF</text>
+<text x="170" y="208" font-size="10" text-anchor="start" fill="#1b1b1b" font-weight="normal">at the pin</text>
+<text x="224" y="164" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA0 (VBAT)</text>
+<circle cx="330" cy="60" r="4.5" fill="#fff" stroke="#c62828" stroke-width="1.8"/>
+<text x="340" y="56" font-size="11" text-anchor="start" fill="#c62828" font-weight="bold">CHARGER + (switch side)</text>
+<polyline points="330,60 330,75" fill="none" stroke="#c62828" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(330 105) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="316" y="100.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">R_top</text>
+<polyline points="330,135 330,185" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="160" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(330 215) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="316" y="210.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">R_bottom</text>
+<path d="M330 245V253M320 253H340M324 257H336M328 261H332" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<polyline points="330,160 460,160" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="400" cy="160" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(400 180) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-20 0H-4M4 0H20"/><path d="M-4 -12V12M4 -12V12" stroke-width="2.4"/></g>
+<path d="M400 200V208M390 208H410M394 212H406M398 216H402" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="410" y="196" font-size="10" text-anchor="start" fill="#1b1b1b" font-weight="normal">100 nF</text>
+<text x="410" y="208" font-size="10" text-anchor="start" fill="#1b1b1b" font-weight="normal">at the pin</text>
+<text x="464" y="164" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA1 (VCHG)</text>
+<rect x="30" y="282" width="470" height="96" rx="4" fill="#fff" stroke="#bbb" stroke-width="1"/>
+<text x="40" y="302" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">Class</text>
+<text x="130" y="302" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">R_top / R_bottom</text>
+<text x="290" y="302" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">full scale</text>
+<text x="400" y="302" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="bold">set vdiv</text>
+<text x="40" y="324" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">A ≤ 16 V</text>
+<text x="130" y="324" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">100 k / 22 k</text>
+<text x="290" y="324" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">18.3 V</text>
+<text x="400" y="324" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">5.545</text>
+<text x="40" y="346" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">B ≤ 33 V</text>
+<text x="130" y="346" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">100 k / 10 k</text>
+<text x="290" y="346" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">36.3 V</text>
+<text x="400" y="346" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">11.0</text>
+<text x="40" y="368" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">C ≤ 100 V</text>
+<text x="130" y="368" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">2 × 165 k / 10 k</text>
+<text x="290" y="368" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">112 V</text>
+<text x="400" y="368" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">34.0</text>
+<text x="540" y="28" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">B. Charge current (low side)</text>
+<rect x="720" y="90" width="110" height="70" rx="3" fill="#fff" stroke="#1b1b1b" stroke-width="1.8"/>
+<text x="775.0" y="119.0" font-size="13" text-anchor="middle" fill="#1b1b1b" font-weight="bold">U2 INA180A2</text>
+<text x="775.0" y="137.0" font-size="11" text-anchor="middle" fill="#666666" font-weight="normal">gain 50</text>
+<polyline points="775,90 775,70" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775" y="104" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">VS</text>
+<polyline points="745,160 745,180" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="745" y="154" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">IN−</text>
+<polyline points="805,160 805,180" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="805" y="154" font-size="10.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">IN+</text>
+<polyline points="720,140 700,140" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="725" y="144" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">GND</text>
+<polyline points="830,125 850,125" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="825" y="129" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">OUT</text>
+<polyline points="775,70 775,60" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M775 60V46M765 46H785" stroke="#c62828" stroke-width="1.8"/>
+<text x="775" y="41" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">3.3 V</text>
+<polyline points="700,140 690,160" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690 160V168M680 168H700M684 172H696M688 176H692" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<polyline points="850,125 900,125" fill="none" stroke="#1565c0" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="905" y="129" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA2 (ICHG)</text>
+<circle cx="580" cy="250" r="4.5" fill="#fff" stroke="#263238" stroke-width="1.8"/>
+<text x="572" y="276" font-size="11" text-anchor="start" fill="#263238" font-weight="bold">CHARGER −</text>
+<g transform="translate(775 250) rotate(0)" stroke="#263238" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="775" y="278" font-size="10.5" text-anchor="middle" fill="#263238" font-weight="normal">R_SHUNT 5 mΩ 2 W (2512)</text>
+<polyline points="580,250 745,250" fill="none" stroke="#263238" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="805,250 960,250" fill="none" stroke="#263238" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="960" cy="250" r="4.5" fill="#fff" stroke="#263238" stroke-width="1.8"/>
+<text x="968" y="276" font-size="11" text-anchor="end" fill="#263238" font-weight="bold">BATTERY − = GND</text>
+<circle cx="900" cy="250" r="3.2" fill="#263238"/>
+<path d="M900 250V258M890 258H910M894 262H906M898 266H902" stroke="#263238" stroke-width="1.6" fill="none"/>
+<polyline points="745,180 745,250" fill="none" stroke="#e65100" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="745" cy="250" r="3.2" fill="#e65100"/>
+<polyline points="805,180 805,250" fill="none" stroke="#e65100" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="805" cy="250" r="3.2" fill="#e65100"/>
+<text x="740" y="232" font-size="10" text-anchor="end" fill="#e65100" font-weight="normal">Kelvin</text>
+<text x="810" y="232" font-size="10" text-anchor="start" fill="#e65100" font-weight="normal">sense</text>
+<polyline points="700,300 620,300" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="620.0,300.0 630.0,304.5 630.0,295.5" fill="#263238"/>
+<text x="705" y="304" font-size="10.5" text-anchor="start" fill="#263238" font-weight="normal">charge current returns to the charger</text>
+<text x="560" y="330" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">Full scale = (3.3 − 0.03) V / (50 × R_SHUNT): 5 mΩ → 13 A, 10 mΩ → 6.5 A, 20 mΩ → 3.3 A.</text>
+<text x="560" y="345" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">One direction only (charge current). Sense wires straight from the shunt pads.</text>
+<text x="20" y="418" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">C. Battery temperature (NTC1 PA3, NTC2 PA4)</text>
+<path d="M90 450V436M80 436H100" stroke="#c62828" stroke-width="1.8"/>
+<text x="90" y="431" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">3.3 V</text>
+<polyline points="90,450 90,465" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(90 495) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="76" y="490.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">10 k 1 %</text>
+<polyline points="90,525 90,545" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90" cy="535" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(90 575) rotate(90)" stroke="#e65100" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-17 9L13 -9H19"/></g>
+<path d="M90 605V613M80 613H100M84 617H96M88 621H92" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="76" y="570" font-size="10.5" text-anchor="end" fill="#e65100" font-weight="bold">NTC1</text>
+<text x="76" y="583" font-size="10.5" text-anchor="end" fill="#e65100" font-weight="normal">10 k B3950</text>
+<polyline points="90,535 200,535" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="535" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(150 555) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-20 0H-4M4 0H20"/><path d="M-4 -12V12M4 -12V12" stroke-width="2.4"/></g>
+<path d="M150 575V583M140 583H160M144 587H156M148 591H152" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="204" y="539" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA3</text>
+<path d="M300 450V436M290 436H310" stroke="#c62828" stroke-width="1.8"/>
+<text x="300" y="431" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">3.3 V</text>
+<polyline points="300,450 300,465" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(300 495) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="286" y="490.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">10 k 1 %</text>
+<polyline points="300,525 300,545" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="300" cy="535" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(300 575) rotate(90)" stroke="#e65100" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/><path d="M-17 9L13 -9H19"/></g>
+<path d="M300 605V613M290 613H310M294 617H306M298 621H302" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="286" y="570" font-size="10.5" text-anchor="end" fill="#e65100" font-weight="bold">NTC2</text>
+<text x="286" y="583" font-size="10.5" text-anchor="end" fill="#e65100" font-weight="normal">10 k B3950</text>
+<polyline points="300,535 410,535" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="360" cy="535" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(360 555) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-20 0H-4M4 0H20"/><path d="M-4 -12V12M4 -12V12" stroke-width="2.4"/></g>
+<path d="M360 575V583M350 583H370M354 587H366M358 591H362" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="414" y="539" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA4</text>
+<text x="20" y="628.0" font-size="10.5" text-anchor="start" fill="#666666" font-weight="normal">NTC on the cell surface, insulated with heat-shrink (cans are live).</text>
+<text x="540" y="418" font-size="14" text-anchor="start" fill="#1b1b1b" font-weight="bold">D. Water probe (PA5)</text>
+<path d="M600 450V436M590 436H610" stroke="#c62828" stroke-width="1.8"/>
+<text x="600" y="431" font-size="11" text-anchor="middle" fill="#c62828" font-weight="bold">3.3 V</text>
+<polyline points="600,450 600,465" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(600 495) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-30 0H-15M15 0H30"/><rect x="-15" y="-6" width="30" height="12" fill="#fff"/></g>
+<text x="586" y="490.0" font-size="10.5" text-anchor="end" fill="#1b1b1b" font-weight="normal">1 M</text>
+<polyline points="600,525 600,560" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="535" r="3.2" fill="#1b1b1b"/>
+<polyline points="600,535 730,535" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="670" cy="535" r="3.2" fill="#1b1b1b"/>
+<g transform="translate(670 555) rotate(90)" stroke="#1b1b1b" stroke-width="1.6" fill="none"><path d="M-20 0H-4M4 0H20"/><path d="M-4 -12V12M4 -12V12" stroke-width="2.4"/></g>
+<path d="M670 575V583M660 583H680M664 587H676M668 591H672" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<text x="734" y="539" font-size="12" text-anchor="start" fill="#1565c0" font-weight="bold">PA5 (WATER)</text>
+<rect x="585" y="560" width="30" height="6" rx="1" fill="#b0bec5" stroke="#263238" stroke-width="1"/>
+<rect x="585" y="574" width="30" height="6" rx="1" fill="#b0bec5" stroke="#263238" stroke-width="1"/>
+<polyline points="600,580 600,595" fill="none" stroke="#1b1b1b" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M600 595V603M590 603H610M594 607H606M598 611H602" stroke="#1b1b1b" stroke-width="1.6" fill="none"/>
+<path d="M628 566q4 6 0 9q-4 -3 0 -9Z" fill="#4fc3f7"/>
+<text x="692" y="586" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">probe A / probe B: two bare traces or two stainless</text>
+<text x="692" y="599" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">screws, 1-2 mm apart, at the LOWEST point of the box.</text>
+<text x="692" y="612" font-size="10.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">Dry = 1000 ‰. Below 500 ‰ (set water) → DANGER 25.</text>
+<text x="992" y="632" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Measurement circuits (dividers, current, NTC, water) - tools/gen_diagrams.py</text>
+</svg>

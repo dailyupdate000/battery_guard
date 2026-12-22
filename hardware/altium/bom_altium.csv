@@ -1,0 +1,77 @@
+Designator,Quantity,Comment,Footprint,Part / note,Class A/B/C variant,Fitted
+"C1, C2",2,2.2 uF 100 V X7R,CAP_1210,,,yes
+"C3, C4",2,22 uF 25 V X7R,CAP_1210,,,yes
+C5,1,100 nF,CAP_0805,PA0,,yes
+C6,1,100 nF,CAP_0805,PA1,,yes
+C7,1,100 nF,CAP_0805,PA2,,yes
+C8,1,100 nF,CAP_0805,PA3,,yes
+C9,1,100 nF,CAP_0805,PA4,,yes
+C10,1,100 nF,CAP_0805,PA5,,yes
+C11,1,100 nF,CAP_0805,LM393 decoupling,,yes
+C12,1,100 nF,CAP_0805,INA180 decoupling,,yes
+C13,1,2.2 nF 50 V X7R,CAP_0805,C_BST,,yes
+C14,1,3300 pF,CAP_0805,C_A ripple,,yes
+C15,1,56 pF C0G,CAP_0805,C_B ripple,,yes
+"D1, D2",2,SS110,SMA,SS110,,yes
+D3,1,1N4148W,SOD123,1N4148W,,yes
+D4,1,SS14,SMA,SS14 (low Vf),AUX 5 V input,yes
+J1,1,"CHARGER (1 = +, 2 = -)",TB2_7.62,terminal block 7.62 mm,,yes
+J2,1,"BATTERY (1 = +, 2 = -)",TB2_7.62,terminal block 7.62 mm,,yes
+J3,1,"LOAD (1 = +, 2 = -)",TB2_7.62,terminal block 7.62 mm,option: load switch,option (DNP by default)
+J4,1,"NTC1, NTC2 (1 NTC1, 2 GND, 3 NTC2, 4 GND)",JST_XH_4,B4B-XH-A,,yes
+J5,1,TH1 thermostat KSD9700 70 C NC (2 wires),JST_XH_2,B2B-XH-A,no thermostat: plug a shorting link,yes
+J6,1,"WATER PROBE (1 probe A, 2 probe B = GND)",JST_XH_2,B2B-XH-A,,yes
+J7,1,"PANEL (1 BTN, 2 GND, 3 LED red, 4 LED green, 5 GND, 6 +5V buzzer, 7 buzzer -, 8 GND)",JST_XH_8,B8B-XH-A,,yes
+J8,1,"UART (1 GND, 2 TX = PA9, 3 RX = PA10)",HDR1X3,,,yes
+J9,1,"BME280 (1 VIN 3.3 V, 2 GND, 3 SCL, 4 SDA)",JST_XH_4,B4B-XH-A,match the order of YOUR module,yes
+J10,1,MPU-6050 GY-521 (VCC GND SCL SDA XDA XCL AD0 INT),HDR1X8_F,,option,yes
+J11,1,"AUX 5 V IN (1 = +5 V, 2 = GND)",JST_XH_2,B2B-XH-A,needed below 7 V battery voltage,yes
+JP1,1,battery supply jumper,HDR1X2,2-pin header + jumper,removed = charger only,yes
+L1,1,68 uH,IND_PWR,shielded power inductor,,yes
+NT1,1,net tie BAT_N-GND,NETTIE,"copper only (Net Tie, No BOM)",GND star point at RS1 pad 2,yes
+NT2,1,net tie BAT_N-ISNS_P,NETTIE,"copper only (Net Tie, No BOM)",Kelvin sense at RS1 pad 2,yes
+"Q1, Q2",2,IRLZ44N,TO220_V,IRLZ44NPbF,"A, B: IRLZ44N; C: IRL540N",yes
+"Q3, Q4",2,MMBT3904,SOT23_3,MMBT3904,,yes
+"Q5, Q6",2,IRLZ44N,TO220_V,IRLZ44NPbF,option; class C: IRL540N,option (DNP by default)
+Q7,1,MMBT3904,SOT23_3,MMBT3904,option,option (DNP by default)
+R1,1,158 k 1 %,RES_0805,R_FB1,,yes
+R2,1,49.9 k 1 %,RES_0805,R_FB2,,yes
+R3,1,42.2 k 1 %,RES_0805,R_RON,,yes
+R4,1,180 R,RES_0805,,,yes
+"R5, R9, R21",3,1 k,RES_0805,,,yes
+"R6, R22",2,100 k,RES_0805,,,yes
+R7,1,10 M,RES_0805,,VOM1271 Isc only 6 uA min: do not use 1 M,yes
+R8,1,100 R,RES_0805,,,yes
+R10A,1,118 k 1 %,RES_1206,R_a part 1,table in docs/04 4.6 (24 V AGM: 118 k),yes
+R10B,1,0 R,RES_1206,R_a part 2,"0 R, or 169 k for 20S Li-ion (2 x 169 k)",yes
+R11,1,10 k 1 %,RES_0805,R_b,,yes
+R12A,1,100 k 1 %,RES_1206,VBAT R_top part 1,"A, B: 100 k; C: 165 k",yes
+R12B,1,0 R,RES_1206,VBAT R_top part 2,"A, B: 0 R; C: 165 k",yes
+R13,1,10 k 1 %,RES_0805,VBAT R_bottom,"A: 22 k; B, C: 10 k",yes
+R14A,1,100 k 1 %,RES_1206,VCHG R_top part 1,"A, B: 100 k; C: 165 k",yes
+R14B,1,0 R,RES_1206,VCHG R_top part 2,"A, B: 0 R; C: 165 k",yes
+R15,1,10 k 1 %,RES_0805,VCHG R_bottom,"A: 22 k; B, C: 10 k",yes
+R16,1,10 k 1 %,RES_0805,NTC1 pull-up,,yes
+R17,1,10 k 1 %,RES_0805,NTC2 pull-up,,yes
+R18,1,1 M,RES_0805,water pull-up,,yes
+R19,1,4.7 k,RES_0805,I2C SCL pull-up,fit only if the modules have none,option (DNP by default)
+R20,1,4.7 k,RES_0805,I2C SDA pull-up,fit only if the modules have none,option (DNP by default)
+R23,1,330 R,RES_0805,red LED,,yes
+R24,1,330 R,RES_0805,green LED,,yes
+R25,1,180 R,RES_0805,,option,option (DNP by default)
+R26,1,1 k,RES_0805,,option,option (DNP by default)
+R27,1,100 k,RES_0805,,option,option (DNP by default)
+R28,1,10 M,RES_0805,,option,option (DNP by default)
+R29,1,100 R,RES_0805,,option,option (DNP by default)
+R30,1,453 k,RES_0805,R_A ripple,,yes
+RS1,1,5 mOhm 2 W,RES_2512,shunt 2512,"3 A: 20 mOhm, 6 A: 10 mOhm, 13 A: 5 mOhm",yes
+SW1,1,SW-18010P vibration switch,SW_VIB,SW-18010P,"option, if no MPU-6050",option (DNP by default)
+SW3,1,DIP switch 10 positions,DIP20_SW,,,yes
+TVS1,1,SMBJ33A,SMB,SMBJ33A,"A: SMBJ18A, B: SMBJ33A, C: SMBJ100A (class C: see README 7)",yes
+U1,1,Blue Pill STM32F103C8T6,BLUEPILL_SKT,2 x 1x20 female header,NUCLEO-F429ZI: wire by pin name,yes
+U2,1,LM5164,SO8_PP,LM5164DDAR,,yes
+U3,1,VOM1271,SOP4_VOM,VOM1271T,,yes
+U4,1,INA180A2,SOT23_5,INA180A2IDBVR,,yes
+U5,1,LM393,SOIC8,LM393DR,,yes
+U6,1,TL431B,SOT23_3,TL431BIDBZR (DBZ),,yes
+U7,1,VOM1271,SOP4_VOM,VOM1271T,option: load switch,option (DNP by default)

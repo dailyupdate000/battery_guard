@@ -1,0 +1,27 @@
+footprint,pads,how_to_make_in_AD15,used_by
+BLUEPILL_SKT,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,"by hand: two 1 x 20 female headers, 2.54 mm pitch, rows 15.24 mm apart [MEASURE your board]; pads 1-20 = header with VB...G, pads 21-40 = header with 3.3...B12; both rows run the same way: pad k faces pad 20+k (VB faces 3.3, G faces B12 at the USB end)",U1
+CAP_0805,1 2,"IPC wizard: CHIP, capacitor 0805",C5 C6 C7 C8 C9 C10 C11 C12 C13 C14 C15
+CAP_1210,1 2,"IPC wizard: CHIP, capacitor 1210",C1 C2 C3 C4
+DIP20_SW,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,"IPC wizard: DIP, 20 pins, 7.62 mm rows (10-position DIP switch)",SW3
+HDR1X2,1 2,by hand: 1 x 2 pin header 2.54 mm (jumper),JP1
+HDR1X3,1 2 3,by hand: 1 x 3 pin header 2.54 mm,J8
+HDR1X8_F,1 2 3 4 5 6 7 8,by hand: 1 x 8 female header 2.54 mm (GY-521 module),J10
+IND_PWR,1 2,"from the drawing of the inductor you buy (68 uH, >= 0.5 A saturation, shielded) [part UNCONFIRMED]",L1
+JST_XH_2,1 2,"by hand: JST B2B-XH-A, 2.50 mm",J5 J6 J11
+JST_XH_4,1 2 3 4,"by hand: JST B4B-XH-A, 2.50 mm",J4 J9
+JST_XH_8,1 2 3 4 5 6 7 8,"by hand: JST B8B-XH-A, 2.50 mm",J7
+NETTIE,1 2,"by hand: net tie, two 1 x 1 mm pads joined by a short track on the footprint; Component Type = Net Tie (No BOM). Place it touching RS1 pad 2",NT1 NT2
+RES_0805,1 2,"IPC wizard: CHIP, resistor 0805",R1 R2 R3 R4 R5 R6 R7 R8 R9 R11 R13 R15 R16 R17 R18 R19 R20 R21 R22 R23 R24 R25 R26 R27 R28 R29 R30
+RES_1206,1 2,"IPC wizard: CHIP, resistor 1206 (high-voltage dividers: longer creepage)",R10A R10B R12A R12B R14A R14B
+RES_2512,1 2,"IPC wizard: CHIP, resistor 2512; widen the pads for the current, Kelvin traces from the inner pad edges",RS1
+SMA,K A,"IPC wizard: SODFL/MOLDED (DO-214AC, SMA); name the pads K (cathode, band) and A",D1 D2 D4
+SMB,K A,"IPC wizard: MOLDED (DO-214AA, SMB); name the pads K (cathode, band) and A",TVS1
+SO8_PP,1 2 3 4 5 6 7 8 9,"IPC wizard: SOIC 8 leads with thermal pad = pad 9 (LM5164 DDA, datasheet land pattern)",U2
+SOD123,K A,IPC wizard: SOD123; name the pads K (cathode) and A,D3
+SOIC8,1 2 3 4 5 6 7 8,"IPC wizard: SOIC, 8 leads, 1.27 mm",U5
+SOP4_VOM,1 2 3 4,by hand from the VOM1271 datasheet package drawing (SOP-4),U3 U7
+SOT23_3,1 2 3,"IPC wizard: SOT23, 3 leads",Q3 Q4 Q7 U6
+SOT23_5,1 2 3 4 5,"IPC wizard: SOT23, 5 leads",U4
+SW_VIB,1 2,by hand from the SW-18010P drawing (2 leads) [drawing not in the folder],SW1
+TB2_7.62,1 2,"by hand from the terminal block drawing: 2 poles, 7.62 mm, rated >= 1.25 x charge current",J1 J2 J3
+TO220_V,1 2 3,"by hand: TO-220 vertical, 3 pads 2.54 mm, 1.2 mm drill, clip-on heatsink outline",Q1 Q2 Q5 Q6

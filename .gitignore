@@ -1,0 +1,7 @@
+build/
+offline_kit/
+keil/Objects/
+keil/Listings/
+keil/*.uvguix.*
+keil/*.uvoptx
+__pycache__/

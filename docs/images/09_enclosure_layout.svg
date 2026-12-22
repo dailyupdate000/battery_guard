@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<title>Enclosure layout for rain, snow and bumps</title>
+<rect width="1000" height="640" fill="#ffffff"/>
+<text x="20" y="30" font-size="15" text-anchor="start" fill="#1b1b1b" font-weight="bold">Front view (lid removed)</text>
+<rect x="120" y="60" width="420" height="420" rx="16" fill="#eceff1" stroke="#607d8b" stroke-width="6"/>
+<rect x="160" y="110" width="340" height="230" rx="6" fill="#2e7d32" stroke="#1b5e20" stroke-width="1.5"/>
+<text x="330" y="132" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">perfboard / PCB, conformal coated</text>
+<rect x="180" y="150" width="90" height="160" rx="3" fill="#1565c0" stroke="#0d47a1" stroke-width="1.4"/>
+<text x="225" y="220" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">Blue Pill</text>
+<rect x="290" y="150" width="110" height="70" rx="3" fill="#455a64" stroke="#263238" stroke-width="1.4"/>
+<text x="345" y="175" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="bold">Q1 Q2 on</text>
+<text x="345" y="189" font-size="10.5" text-anchor="middle" fill="#fff" font-weight="normal">heatsink</text>
+<rect x="420" y="150" width="60" height="50" rx="3" fill="#7b1fa2" stroke="#4a148c" stroke-width="1.4"/>
+<text x="450" y="172" font-size="9.5" text-anchor="middle" fill="#fff" font-weight="bold">BME280</text>
+<text x="450" y="185" font-size="9.5" text-anchor="middle" fill="#fff" font-weight="normal">uncoated</text>
+<rect x="290" y="240" width="110" height="70" rx="3" fill="#33691e" stroke="#1b5e20" stroke-width="1.4"/>
+<text x="345" y="270" font-size="10" text-anchor="middle" fill="#fff" font-weight="normal">LM5164, INA180</text>
+<text x="345" y="284" font-size="10" text-anchor="middle" fill="#fff" font-weight="normal">LM393, TL431</text>
+<rect x="420" y="220" width="60" height="40" rx="3" fill="#1976d2" stroke="#0d47a1" stroke-width="1.4"/>
+<text x="450" y="244" font-size="10" text-anchor="middle" fill="#fff" font-weight="bold">MPU</text>
+<text x="450" y="282" font-size="9.5" text-anchor="middle" fill="#fff" font-weight="normal">standoffs</text>
+<text x="450" y="296" font-size="9.5" text-anchor="middle" fill="#fff" font-weight="normal">M3 + rubber</text>
+<rect x="160" y="360" width="80" height="40" rx="6" fill="#fffde7" stroke="#c9b26b" stroke-width="1.2"/>
+<text x="200" y="376" font-size="9.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">silica gel</text>
+<text x="200" y="388" font-size="9.5" text-anchor="middle" fill="#1b1b1b" font-weight="normal">renew yearly</text>
+<rect x="270" y="458" width="70" height="10" rx="2" fill="#b0bec5" stroke="#263238" stroke-width="1"/>
+<path d="M350 460q5 7 0 11q-5 -4 0 -11Z" fill="#4fc3f7"/>
+<rect x="370" y="480" width="20" height="16" rx="2" fill="#90a4ae" stroke="#455a64" stroke-width="1"/>
+<path d="M380 496V540q0 30 -20 30q-20 0 -20 -30V520" fill="none" stroke="#c62828" stroke-width="4"/>
+<text x="360" y="584" font-size="10" text-anchor="middle" fill="#666666" font-weight="normal">charger</text>
+<rect x="420" y="480" width="20" height="16" rx="2" fill="#90a4ae" stroke="#455a64" stroke-width="1"/>
+<path d="M430 496V540q0 30 -20 30q-20 0 -20 -30V520" fill="none" stroke="#c62828" stroke-width="4"/>
+<text x="410" y="584" font-size="10" text-anchor="middle" fill="#666666" font-weight="normal">battery</text>
+<rect x="470" y="480" width="20" height="16" rx="2" fill="#90a4ae" stroke="#455a64" stroke-width="1"/>
+<path d="M480 496V540q0 30 -20 30q-20 0 -20 -30V520" fill="none" stroke="#e65100" stroke-width="4"/>
+<text x="460" y="584" font-size="10" text-anchor="middle" fill="#666666" font-weight="normal">sensors</text>
+<rect x="180" y="480" width="24" height="12" rx="3" fill="#fff" stroke="#455a64" stroke-width="1.2"/>
+<path d="M186 498v8M192 498v10M198 498v8" stroke="#90caf9" stroke-width="2"/>
+<polyline points="536,80 572,76" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="536" cy="80" r="3" fill="#666666"/>
+<text x="580" y="80" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">IP65/IP66 box, light grey or white (less sun heat)</text>
+<polyline points="450,160 572,136" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="450" cy="160" r="3" fill="#666666"/>
+<text x="580" y="140" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">BME280 inside, not coated; senses air, humidity, pressure</text>
+<polyline points="400,180 572,196" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="400" cy="180" r="3" fill="#666666"/>
+<text x="580" y="200" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">MOSFETs: heatsink above about 4 A; keep away from BME280</text>
+<polyline points="480,280 572,256" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="480" cy="280" r="3" fill="#666666"/>
+<text x="580" y="260" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">every board on standoffs; no part hanging on its wires</text>
+<polyline points="240,380 572,326" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="240" cy="380" r="3" fill="#666666"/>
+<text x="580" y="330" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">silica gel against condensation at night</text>
+<polyline points="345,466 572,396" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="345" cy="466" r="3" fill="#666666"/>
+<text x="580" y="400" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">water probe at the LOWEST inside point → DANGER 25</text>
+<polyline points="192,486 572,466" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="192" cy="486" r="3" fill="#666666"/>
+<text x="580" y="470" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">ePTFE breather vent (M12) at the bottom: equalises</text>
+<polyline points="480,490 572,526" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="480" cy="490" r="3" fill="#666666"/>
+<text x="580" y="530" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">cable glands ONLY at the bottom, with drip loops</text>
+<text x="580" y="486" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">pressure and humidity, keeps liquid water out</text>
+<text x="580" y="546" font-size="11.5" text-anchor="start" fill="#1b1b1b" font-weight="normal">water runs down the cable and drips off before the gland</text>
+<text x="330.0" y="44" font-size="10.5" text-anchor="middle" fill="#666666" font-weight="normal">mounted upright, glands down; rubber / vibration pads behind the box</text>
+<rect x="20" y="590" width="960" height="40" rx="6" fill="#fff8e1" stroke="#c9b26b" stroke-width="1"/>
+<text x="30" y="608" font-size="11" text-anchor="start" fill="#1b1b1b" font-weight="normal">Lid: button (IP67) and two LEDs, sealed. Lead-acid batteries stay OUTSIDE this box (hydrogen). Strap the battery so it cannot move; foam pad between battery and box.</text>
+<text x="992" y="632" font-size="10" text-anchor="end" fill="#999">Battery Guardian - Enclosure layout for rain, snow and bumps - tools/gen_diagrams.py</text>
+</svg>

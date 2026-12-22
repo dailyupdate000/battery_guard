@@ -1,0 +1,4 @@
+*.NET -text
+*.dxf -text
+*.pdf binary
+*.ps1 text eol=crlf

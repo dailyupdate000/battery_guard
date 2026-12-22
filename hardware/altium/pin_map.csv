@@ -1,0 +1,95 @@
+ref,pin_name,pad,source
+Q1,G,1,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q1,D,2,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q1,S,3,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q2,G,1,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q2,D,2,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q2,S,3,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q3,B,1,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q3,E,2,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q3,C,3,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q4,B,1,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q4,E,2,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q4,C,3,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q5,G,1,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q5,D,2,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q5,S,3,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q6,G,1,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q6,D,2,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q6,S,3,"IR/Infineon TO-220AB lead order 1 G, 2 D, 3 S (tab = D); the datasheet in the folder (rev 2.1 p.8) numbers leads 1-3 but does not name them: CHECK the part you buy"
+Q7,B,1,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q7,E,2,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+Q7,C,3,"MMBT3904 SOT-23 standard 1 B, 2 E, 3 C [UNCONFIRMED: no datasheet in the folder]"
+U1,VB,1,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,C13,2,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,C14,3,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,C15,4,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A0,5,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A1,6,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A2,7,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A3,8,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A4,9,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A5,10,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A6,11,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A7,12,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B0,13,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B1,14,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B10,15,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B11,16,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,R,17,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,3V3_1,18,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,G1,19,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,G2,20,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,3V3_2,21,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,G3,22,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,5V,23,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B9,24,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B8,25,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B7,26,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B6,27,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B5,28,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B4,29,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B3,30,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A15,31,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A12,32,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A11,33,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A10,34,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A9,35,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,A8,36,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B15,37,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B14,38,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B13,39,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U1,B12,40,"stm32-base.org board page ""STM32F103C8T6 Blue Pill"" (header lists, pin 1..20); physical pin 1 end and 15.24 mm row spacing UNCONFIRMED: check against your board"
+U2,GND,1,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,VIN,2,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,EN,3,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,RON,4,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,FB,5,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,PGOOD,6,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,BST,7,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,SW,8,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U2,EP,9,LM5164 datasheet SNVSAU4D p.3 Table 4-1 (DDA); EP -> GND
+U3,A,1,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U3,K,2,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U3,VON,3,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U3,VOP,4,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U4,OUT,1,"INA180 datasheet SBOS741H p.4 Figure 6-1 / Table 6-1, SOT-23 Pinout A (INA180Ax)"
+U4,GND,2,"INA180 datasheet SBOS741H p.4 Figure 6-1 / Table 6-1, SOT-23 Pinout A (INA180Ax)"
+U4,IN+,3,"INA180 datasheet SBOS741H p.4 Figure 6-1 / Table 6-1, SOT-23 Pinout A (INA180Ax)"
+U4,IN-,4,"INA180 datasheet SBOS741H p.4 Figure 6-1 / Table 6-1, SOT-23 Pinout A (INA180Ax)"
+U4,VS,5,"INA180 datasheet SBOS741H p.4 Figure 6-1 / Table 6-1, SOT-23 Pinout A (INA180Ax)"
+U5,1OUT,1,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,1IN-,2,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,1IN+,3,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,GND,4,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,2IN+,5,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,2IN-,6,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,2OUT,7,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U5,VCC,8,LM393 datasheet SLCS005AH p.3 Pin Functions (SOIC)
+U6,K,1,"TL431 datasheet SLVS543S p.4 Pin Functions, TL431x DBZ (SOT-23-3)"
+U6,REF,2,"TL431 datasheet SLVS543S p.4 Pin Functions, TL431x DBZ (SOT-23-3)"
+U6,A,3,"TL431 datasheet SLVS543S p.4 Pin Functions, TL431x DBZ (SOT-23-3)"
+U7,A,1,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U7,K,2,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U7,VON,3,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"
+U7,VOP,4,"VOM1271 datasheet rev 1.9 p.1 pin figure: LED 1 anode -> 2 cathode; output diode string anode at pin 4 (+, to the gates), pin 3 (-, to the sources)"

@@ -1,0 +1,54 @@
+Ref,Qty,Part,Value / type,Package,Class,Approx USD each,Notes
+MCU1,1,STM32F103C8T6 "Blue Pill" board,72 MHz Cortex-M3 (used at 8 MHz HSI),module,all,2.50,or NUCLEO-F429ZI for the F429 build
+PRG1,1,ST-Link V2 programmer,SWD,module,all,2.50,reusable tool
+UART1,1,USB-UART adapter,CH340 / CP2102 3.3 V levels,module,all,1.00,reusable tool; console 115200 8N1
+U1,1,LM5164,6-100 V buck 1 A,SOIC-8 PowerPAD,all,1.80,values in docs/04 4.2 [UNCONFIRMED for 5 V]
+U1-alt,1,LM2596-5.0 module,4.5-40 V buck,module,A B,1.00,cheaper alternative; higher no-load current
+L1,1,Inductor,68 uH >= 0.5 A,SMD power,all,0.30,for LM5164
+C1 C2,2,Capacitor,2.2 uF 100 V X7R,1210,all,0.15,LM5164 input
+C3 C4,2,Capacitor,22 uF 25 V X7R,1210,all,0.15,LM5164 output
+R1 R2 R3,3,Resistor,158 k / 49.9 k / 42.2 k 1 %,0805,all,0.01,LM5164 FB1 / FB2 / RON
+RA CA CB CBST,4,R/C,453 k / 3300 pF / 56 pF / 2.2 nF,0805,all,0.02,LM5164 ripple network + bootstrap
+D1 D2,2,Schottky diode,SS110 (1 A 100 V),SMA,all,0.05,power OR from charger / battery
+JP1,1,Jumper,2-pin,2.54 mm,all,0.02,remove = electronics powered from charger only
+F1 F2,2,Fuse + holder,1.25 x max charge current,blade ATO (A B) / DC-rated (C),all,0.80,F2 as close to the battery as possible
+TVS1,1,TVS diode,SMBJ18A / SMBJ33A / SMBJ100A,SMB,A / B / C,0.15,charger input [UNCONFIRMED selection]
+U2,1,INA180A2,current sense amp gain 50,SOT-23-5,all,0.40,supply 3.3 V
+RS1,1,Shunt resistor,5 mOhm 2 W (or 10 / 20 mOhm),2512,all,0.30,Kelvin sense wires
+U3,1,VOM1271,photovoltaic MOSFET driver,SOP-4,all,2.50,floating 8 V gate drive
+Q1 Q2,2,N-MOSFET,IRLZ44N (A B) / IRL540N (C),TO-220,all,0.50,back to back; heatsink above ~4 A
+Q3,1,NPN transistor,MMBT3904 / 2N3904,SOT-23,all,0.03,VOM1271 LED driver
+R4,1,Resistor,180 Ohm,0805,all,0.01,VOM1271 LED (~10 mA)
+R5 R6,2,Resistor,1 k / 100 k,0805,all,0.01,Q3 base / base pull-down (switch OFF at reset)
+R7,1,Resistor,10 M,0805,all,0.01,gate-source of Q1 Q2 (not 1 M: VOM1271 Isc 6 uA min)
+R8,1,Resistor,100 Ohm,0805,all,0.01,gate series
+TH1,1,Bimetal thermostat,KSD9700 70 C normally closed,disc,all,0.30,on the battery [UNCONFIRMED no datasheet]
+U5,1,LM393,dual comparator,SOIC-8,all,0.10,hardware over-voltage
+U6,1,TL431B,2.495 V reference 0.5 %,SOT-23,all,0.10,
+R9,1,Resistor,1 k,0805,all,0.01,TL431 bias
+R10 R11,2,Resistor,R_a (table docs/04 4.6) / 10 k 1 %,0805,all,0.01,hardware trip divider
+R12 R13,2,Resistor,R_top / R_bottom 1 % (100k/22k A; 100k/10k B; 2x165k/10k C),0805 or 1206 for C,all,0.02,battery divider PA0
+R14 R15,2,Resistor,same as R12 R13,0805 or 1206,all,0.02,charger divider PA1
+C5-C10,6,Capacitor,100 nF X7R,0805,all,0.01,at PA0..PA5
+NTC1 NTC2,2,NTC probe,10 k B3950 waterproof,probe,all,0.50,on the cells; insulate
+R16 R17,2,Resistor,10 k 1 %,0805,all,0.01,NTC pull-ups
+R18,1,Resistor,1 M,0805,all,0.01,water probe pull-up
+WP1,1,Water probe,two traces / two stainless screws,-,all,0.10,lowest point of the box
+U7,1,BME280 module,T / RH / P I2C 3.3 V,module,all,3.00,check it is not a BMP280
+U8,1,MPU-6050 module GY-521,accelerometer I2C,module,option,1.50,impact / drop / tilt
+SW1,1,Vibration switch,SW-18010P,radial,option,0.10,if no MPU-6050
+SW2,1,Push button,12 mm IP67 momentary,panel,all,0.80,mute / clear
+SW3,1,DIP switch,10 positions,DIP-20,all,0.30,chemistry / cells / long-life
+LED1 LED2,2,LED,red / green 3 mm + 330 Ohm,THT,all,0.05,
+BZ1,1,Buzzer,active 5 V,12 mm,all,0.20,+ NPN MMBT3904 + 1N4148
+J1 J2 J3,3,Power connector,XT60 or Anderson SB50 (keyed),-,all,0.60,charger / battery / load
+BOX1,1,Enclosure,IP65 ABS light grey ~115x90x55 mm,-,all,3.00,larger if battery inside
+GL1-4,4,Cable gland,PG7 / M12 IP68,-,all,0.25,bottom side only
+VENT1,1,Breather vent,M12 ePTFE membrane,-,all,1.00,pressure / humidity equalisation
+PCB1,1,Carrier PCB,2-layer 100 x 80 mm (hardware/altium),-,all,4.00,1 of a 5-board order incl. shipping share [UNCONFIRMED]
+SKT1,2,Female header,1 x 20 2.54 mm,THT,all,0.25,Blue Pill socket
+TB1,2,Terminal block,2-pole 7.62 mm,THT,all,0.50,J1 J2 on the PCB (J3 option)
+JST1,1,JST XH set,2/4/8-pin headers + housings,THT,all,0.60,J4..J11
+HS1 HS2,2,Heatsink,TO-220 clip-on,-,all,0.40,Q1 Q2 above ~4 A
+MISC,1,Misc,silica gel bag; conformal coating; ferrules; heat-shrink; perfboard,-,all,4.00,
+LOAD-OPT,1,Load switch option,VOM1271 + 2 MOSFETs + Q + R as charger switch,-,option,4.50,deep-discharge protection on PB13
