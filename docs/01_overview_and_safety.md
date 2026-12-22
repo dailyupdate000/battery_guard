@@ -1,3 +1,5 @@
+**English** | [简体中文](01_overview_and_safety.zh-CN.md)
+
 # 01 — Overview and safety
 
 ## What Battery Guardian is

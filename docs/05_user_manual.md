@@ -1,3 +1,5 @@
+**English** | [简体中文](05_user_manual.zh-CN.md)
+
 # 05 — User manual
 
 ## 1. What you see and hear

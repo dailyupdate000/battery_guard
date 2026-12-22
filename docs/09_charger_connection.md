@@ -1,3 +1,5 @@
+**English** | [简体中文](09_charger_connection.zh-CN.md)
+
 # 09 — Connecting to real chargers: safety, compatibility and ease of use
 
 This chapter answers three practical questions:

@@ -1,3 +1,5 @@
+**English** | [简体中文](07_unconfirmed.zh-CN.md)
+
 # 07 — What is NOT confirmed
 
 Everything in this list was designed or calculated but **not proven**:

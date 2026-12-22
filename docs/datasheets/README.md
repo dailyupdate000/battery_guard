@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # docs/datasheets: offline reference library
 
 These PDFs were collected on 2026-12-22. Every file starts with `%PDF` and

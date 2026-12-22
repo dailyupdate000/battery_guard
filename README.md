@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Battery Guardian
 
 A charge supervisor for STM32F103 (Blue Pill) or STM32F429. It **stops the

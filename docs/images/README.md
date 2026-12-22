@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Circuit diagrams and wiring pictures
 
 All drawings are SVG files. They open offline in any web browser, in VS Code

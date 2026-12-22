@@ -1,3 +1,5 @@
+**English** | [简体中文](06_keil_and_offline_build.zh-CN.md)
+
 # 06 — Building, flashing and testing offline
 
 There are three ways to build. All of them work without internet once the

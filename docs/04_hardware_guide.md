@@ -1,3 +1,5 @@
+**English** | [简体中文](04_hardware_guide.zh-CN.md)
+
 # 04 — Hardware guide
 
 This chapter explains every part of the circuit: what it does, how the values

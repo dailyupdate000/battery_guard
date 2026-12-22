@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Battery Guardian carrier PCB in Altium Designer 15
 
 This folder lets you lay out the Battery Guardian PCB (rev 0.1) in **Altium

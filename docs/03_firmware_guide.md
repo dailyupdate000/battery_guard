@@ -1,3 +1,5 @@
+**English** | [简体中文](03_firmware_guide.zh-CN.md)
+
 # 03 — Firmware guide: how the code works
 
 This chapter is written so that you can understand, change and extend the

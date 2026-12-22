@@ -1,3 +1,5 @@
+**English** | [简体中文](FACTS.zh-CN.md)
+
 # FACTS.md: values read from the PDFs in this folder
 
 How to read this file:

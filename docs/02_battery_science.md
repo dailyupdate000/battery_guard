@@ -1,3 +1,5 @@
+**English** | [简体中文](02_battery_science.zh-CN.md)
+
 # 02 — Battery science: why batteries fail, and every number the firmware uses
 
 This chapter explains, without needing the internet:
