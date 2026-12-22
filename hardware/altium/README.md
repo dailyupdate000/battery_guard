@@ -257,6 +257,10 @@ the path on **both** layers with a row of vias every few mm.
 
 ![Placement guide](placement_guide.svg)
 
+![Expected appearance of the assembled board (illustration)](../../docs/images/13_pcb_top.svg)
+
+*Illustration of the assembled board, drawn to scale from these zones with real package sizes. It is not a photo and not the routed layout.*
+
 The placement guide is on Mechanical 13:
 - the power path along the top edge;
 - shunt and INA180 at the top left;

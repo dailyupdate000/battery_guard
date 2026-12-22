@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="19" text-anchor="start" fill="#1b1b1b" font-weight="bold" >Expected appearance: the closed box (three-quarter view)</text>
+<text x="24.0" y="58.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" text-anchor="start" fill="#5f6b73" font-weight="normal" >预期外观：关闭的外壳（斜视图）</text>
+<rect x="790.0" y="16.0" width="306.0" height="44.0" rx="6" fill="#fff8e1" stroke="#e0b400" stroke-width="1.2" />
+<text x="943.0" y="34.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="middle" fill="#7a5b00" font-weight="bold" >ILLUSTRATION - not a photo of a built unit</text>
+<text x="943.0" y="52.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="middle" fill="#7a5b00" font-weight="normal" >示意图 —— 非实物照片（尚未制作样机）</text>
+<rect x="211.1" y="482.8" width="26.0" height="30.0" rx="3" fill="#9aa5ad" stroke="#5c666d" stroke-width="1" />
+<polygon points="209.1,512.8 239.1,512.8 236.1,528.8 212.1,528.8" fill="#b5bec4" stroke="#5c666d" stroke-width="1" stroke-linejoin="round" />
+<path d="M224 529V563q0 34 -26 34q-24 0 -24 -26V553q0 -12 -12 -12" fill="none" stroke="#c62828" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M198 605q-4 7 0 11q4 -4 0 -11Z" fill="#4fc3f7"/>
+<rect x="303.9" y="482.8" width="26.0" height="30.0" rx="3" fill="#9aa5ad" stroke="#5c666d" stroke-width="1" />
+<polygon points="301.9,512.8 331.9,512.8 328.9,528.8 304.9,528.8" fill="#b5bec4" stroke="#5c666d" stroke-width="1" stroke-linejoin="round" />
+<path d="M317 529V563q0 34 -26 34q-24 0 -24 -26V553q0 -12 -12 -12" fill="none" stroke="#263238" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M291 605q-4 7 0 11q4 -4 0 -11Z" fill="#4fc3f7"/>
+<rect x="396.7" y="482.8" width="26.0" height="30.0" rx="3" fill="#9aa5ad" stroke="#5c666d" stroke-width="1" />
+<polygon points="394.7,512.8 424.7,512.8 421.7,528.8 397.7,528.8" fill="#b5bec4" stroke="#5c666d" stroke-width="1" stroke-linejoin="round" />
+<path d="M410 529V563q0 34 -26 34q-24 0 -24 -26V553q0 -12 -12 -12" fill="none" stroke="#78909c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M384 605q-4 7 0 11q4 -4 0 -11Z" fill="#4fc3f7"/>
+<rect x="489.5" y="482.8" width="26.0" height="30.0" rx="3" fill="#9aa5ad" stroke="#5c666d" stroke-width="1" />
+<polygon points="487.5,512.8 517.5,512.8 514.5,528.8 490.5,528.8" fill="#b5bec4" stroke="#5c666d" stroke-width="1" stroke-linejoin="round" />
+<rect x="493.5" y="528.8" width="18.0" height="6.0" rx="2" fill="#5c666d" stroke="none" stroke-width="1" />
+<rect x="153.8" y="482.8" width="20.0" height="24.0" rx="4" fill="#eceff1" stroke="#5c666d" stroke-width="1" />
+<path d="M159 513v8M164 513v11M169 513v8" fill="none" stroke="#90caf9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="110.0,150.0 574.0,150.0 659.3,89.1 195.3,89.1" fill="#dfe4e8" stroke="#8c979f" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="574.0,150.0 659.3,89.1 659.3,437.1 574.0,498.0" fill="#c3cbd1" stroke="#8c979f" stroke-width="1.5" stroke-linejoin="round" />
+<polygon points="620.9,169.1 646.9,165.1 646.9,191.1 620.9,195.1" fill="#b4bdc4" stroke="#8c979f" stroke-width="1" stroke-linejoin="round" />
+<circle cx="635.9" cy="180.1" r="4.0" fill="#7d878f" stroke="none" stroke-width="1" />
+<polygon points="620.9,391.9 646.9,387.9 646.9,413.9 620.9,417.9" fill="#b4bdc4" stroke="#8c979f" stroke-width="1" stroke-linejoin="round" />
+<circle cx="635.9" cy="402.9" r="4.0" fill="#7d878f" stroke="none" stroke-width="1" />
+<rect x="110.0" y="150.0" width="464.0" height="348.0" rx="10" fill="#f1f3f5" stroke="#8c979f" stroke-width="1.8" />
+<rect x="117.0" y="157.0" width="450.0" height="334.0" rx="7" fill="#f7f8f9" stroke="#c5ccd1" stroke-width="1" />
+<circle cx="128.0" cy="168.0" r="6.5" fill="#d5dadf" stroke="#7d878f" stroke-width="1" />
+<path d="M124.5 168.0H131.5M128.0 164.5V171.5" fill="none" stroke="#6b747b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="556.0" cy="168.0" r="6.5" fill="#d5dadf" stroke="#7d878f" stroke-width="1" />
+<path d="M552.5 168.0H559.5M556.0 164.5V171.5" fill="none" stroke="#6b747b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="128.0" cy="480.0" r="6.5" fill="#d5dadf" stroke="#7d878f" stroke-width="1" />
+<path d="M124.5 480.0H131.5M128.0 476.5V483.5" fill="none" stroke="#6b747b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="556.0" cy="480.0" r="6.5" fill="#d5dadf" stroke="#7d878f" stroke-width="1" />
+<path d="M552.5 480.0H559.5M556.0 476.5V483.5" fill="none" stroke="#6b747b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="147.0" y="190.0" width="300.0" height="268.0" rx="4" fill="#000" stroke="none" stroke-width="1" opacity="0.10"/>
+<rect x="144.0" y="186.0" width="300.0" height="268.0" rx="4" fill="#ffffff" stroke="#b8c0c6" stroke-width="1" />
+<rect x="144.0" y="186.0" width="300.0" height="30.0" rx="4" fill="#263238" stroke="none" stroke-width="1" />
+<text x="156.0" y="207.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" text-anchor="start" fill="#ffffff" font-weight="bold" >BATTERY GUARDIAN</text>
+<text x="434.0" y="207.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10" text-anchor="end" fill="#cfd8dc" font-weight="normal" >class B · 24 V AGM</text>
+<text x="156.0" y="236.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >battery: 24V AGM 100Ah  cells: 12</text>
+<text x="156.0" y="251.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" ></text>
+<text x="156.0" y="267.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >GREEN steady ......... charging</text>
+<text x="156.0" y="282.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >GREEN slow blink ..... full</text>
+<text x="156.0" y="298.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >RED blinks ........... fault code</text>
+<text x="156.0" y="313.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >BEEP every 2 s ....... FAULT, paused</text>
+<text x="156.0" y="329.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#c62828" font-weight="bold" >CONTINUOUS BEEP ...... DANGER, STOPPED</text>
+<text x="156.0" y="344.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >  move away; mains OFF if safe</text>
+<text x="156.0" y="360.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" ></text>
+<text x="156.0" y="375.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >short press .. silence (charge OFF)</text>
+<text x="156.0" y="391.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#c62828" font-weight="bold" >hold 3 s ..... reset after DANGER</text>
+<text x="156.0" y="406.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" ></text>
+<text x="156.0" y="422.0" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >battery first &gt; charger plug &gt; mains</text>
+<text x="156.0" y="437.5" font-family="Consolas, 'Courier New', monospace" font-size="10.2" text-anchor="start" fill="#1b1b1b" font-weight="normal" >codes: 20 over-V · 21 over-T · 25 water</text>
+<circle cx="510.0" cy="224.0" r="14.0" fill="#cfd5da" stroke="#7d878f" stroke-width="1" />
+<circle cx="510.0" cy="224.0" r="20.0" fill="#a5d6a7" stroke="none" stroke-width="1" opacity="0.45"/>
+<circle cx="510.0" cy="224.0" r="8.0" fill="#2e7d32" stroke="#333" stroke-width="0.8" />
+<circle cx="507.5" cy="221.5" r="2.5" fill="#ffffff" stroke="none" stroke-width="1" opacity="0.7"/>
+<text x="510.0" y="254.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10" text-anchor="middle" fill="#5f6b73" font-weight="bold" >CHARGE</text>
+<circle cx="510.0" cy="286.0" r="14.0" fill="#cfd5da" stroke="#7d878f" stroke-width="1" />
+<circle cx="510.0" cy="286.0" r="8.0" fill="#c62828" stroke="#333" stroke-width="0.8" />
+<circle cx="507.5" cy="283.5" r="2.5" fill="#ffffff" stroke="none" stroke-width="1" opacity="0.7"/>
+<text x="510.0" y="316.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10" text-anchor="middle" fill="#5f6b73" font-weight="bold" >FAULT</text>
+<circle cx="510.0" cy="402.0" r="26.0" fill="#cfd5da" stroke="#7d878f" stroke-width="1.2" />
+<circle cx="510.0" cy="402.0" r="19.0" fill="#37474f" stroke="#263238" stroke-width="1" />
+<circle cx="505.0" cy="396.0" r="6.0" fill="#ffffff" stroke="none" stroke-width="1" opacity="0.18"/>
+<text x="510.0" y="444.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10" text-anchor="middle" fill="#5f6b73" font-weight="bold" >MUTE / RESET</text>
+<path d="M414.0 201.0L729.0 114.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="414.0" cy="201.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="118.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Laminated lid label: lights, sounds, codes</text>
+<text x="735.0" y="135.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >覆膜面板标签：指示灯、声音、故障代码</text>
+<path d="M520.0 224.0L729.0 168.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="520.0" cy="224.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="172.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Green LED: charging / full / waiting</text>
+<text x="735.0" y="189.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >绿灯：充电中 / 已充满 / 等待充电器</text>
+<path d="M520.0 286.0L729.0 222.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="520.0" cy="286.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="226.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Red LED: blinks the fault code</text>
+<text x="735.0" y="243.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >红灯：闪烁显示故障代码</text>
+<path d="M532.0 402.0L729.0 276.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="532.0" cy="402.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="280.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >IP67 button: short = mute, hold 3 s = reset</text>
+<text x="735.0" y="297.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >IP67 按钮：短按静音，长按 3 秒复位</text>
+<path d="M635.9 179.1L729.0 330.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="635.9" cy="179.1" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="334.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Wall flanges, rubber pads behind (bumps)</text>
+<text x="735.0" y="351.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >安装耳固定在墙上，背后垫橡胶减震垫（防颠簸）</text>
+<path d="M316.9 558.0L729.0 384.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="316.9" cy="558.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="388.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Glands ONLY at the bottom, with drip loops</text>
+<text x="735.0" y="405.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >电缆密封接头只装在底部，导线留滴水弯</text>
+<path d="M163.8 516.8L729.0 438.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="163.8" cy="516.8" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="442.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >ePTFE breather vent (M12)</text>
+<text x="735.0" y="459.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >ePTFE 透气阀（M12）：平衡气压与湿度</text>
+<path d="M659.3 119.1L729.0 492.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="659.3" cy="119.1" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="735.0" y="496.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >IP65 ABS box, light grey (less sun heat)</text>
+<text x="735.0" y="513.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >IP65 ABS 外壳，浅灰色（减少日晒升温）</text>
+<text x="735.0" y="530.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >about 160 × 120 × 70 mm for the PCB build</text>
+<text x="735.0" y="547.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >PCB 版本约 160 × 120 × 70 mm</text>
+<text x="204.1" y="666.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="600" >charger</text>
+<text x="204.1" y="682.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#5f6b73" font-weight="normal" >充电器</text>
+<text x="296.9" y="666.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="600" >battery</text>
+<text x="296.9" y="682.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#5f6b73" font-weight="normal" >电池</text>
+<text x="389.7" y="666.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="600" >sensors</text>
+<text x="389.7" y="682.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#5f6b73" font-weight="normal" >NTC + 温控</text>
+<text x="482.5" y="666.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="600" >spare</text>
+<text x="482.5" y="682.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="10.5" text-anchor="middle" fill="#5f6b73" font-weight="normal" >备用（堵头）</text>
+<text x="24.0" y="746.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="start" fill="#5f6b73" font-weight="normal" >Drawn from docs/04 §5-6, docs/09 §6 and the BOM; sizes approximate. Replace with a photo of the first unit. tools/gen_appearance.py</text>
+</svg>

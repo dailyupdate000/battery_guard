@@ -505,6 +505,10 @@ and [../hardware/pinmap.csv](../hardware/pinmap.csv).
 
 ![Enclosure layout: glands at the bottom with drip loops, vent, water probe, silica gel, standoffs](images/09_enclosure_layout.svg)
 
+![Expected appearance with the lid removed: carrier PCB, cables, BME280, silica gel (illustration)](images/12_device_open.svg)
+
+*Illustration, not a photo. The carrier-PCB build needs a box of about 160 × 120 × 70 mm, larger than the 115 × 90 × 55 mm that is enough for a perfboard build.*
+
 | Topic | What to do | Why |
 |---|---|---|
 | Box | ABS or polycarbonate, rated **IP65 or IP66**, light grey or white | IP65 = dust tight + water jets; light colour = less sun heating |

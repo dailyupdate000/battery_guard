@@ -16,6 +16,10 @@
                   buzzer, LEDs, button, DIP switch, serial console
 ```
 
+![成品预期外观（示意图）](docs/images/11_device_closed.svg)
+
+*预期成品外观示意图，根据设计绘制，并非实物照片：尚未制作样机。* 盒内布置：[12_device_open.svg](docs/images/12_device_open.svg)；装配好的 PCB：[13_pcb_top.svg](docs/images/13_pcb_top.svg)。
+
 ![系统框图](docs/images/01_block_diagram.svg)
 
 电路图和接线图：[docs/images/](docs/images/README.zh-CN.md)。
@@ -228,8 +232,8 @@ Keil MDK、CubeProgrammer 和 ST-Link 驱动需要登录或填写网页表单，
 | `tests/host` | 带电池模拟器的 PC 测试 |
 | `tests/target` | 交叉编译脚本（zig） |
 | `hardware` | 物料清单、引脚映射、**`altium/`：Altium Designer 15 用的载板 PCB 资料包**（网表、板框 DXF、封装、规则、布局指南） |
-| `docs` | 9 个章节、`images/`（10 张电路、接线和状态图）+ `datasheets/`（27 份原版 PDF，带页码引用的 FACTS.md） |
-| `tools` | PCB 生成器（`gen_altium.py`）、图纸生成器（`gen_diagrams.py`）、NTC 表生成器、ELF 大小统计工具、Keil 工程生成器、离线工具包下载器 |
+| `docs` | 9 个章节、`images/`（10 张电路、接线和状态图 + 3 张外观示意图）+ `datasheets/`（27 份原版 PDF，带页码引用的 FACTS.md） |
+| `tools` | PCB 生成器（`gen_altium.py`）、图纸生成器（`gen_diagrams.py`、`gen_appearance.py`）、NTC 表生成器、ELF 大小统计工具、Keil 工程生成器、离线工具包下载器 |
 
 ## 快捷命令
 
@@ -239,6 +243,7 @@ powershell -ExecutionPolicy Bypass -File tests\target\build_fw.ps1   # firmware 
 python tools\keil\gen_keil_project.py                                # regenerate the Keil project
 python tools\gen_altium.py                                            # regenerate the Altium PCB package
 python tools\gen_diagrams.py                                          # regenerate docs\images\*.svg
+python tools\gen_appearance.py                                        # regenerate the appearance illustrations
 powershell -ExecutionPolicy Bypass -File tools\offline\fetch_offline_kit.ps1   # once, while online
 ```
 

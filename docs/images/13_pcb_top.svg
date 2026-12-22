@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="19" text-anchor="start" fill="#1b1b1b" font-weight="bold" >Expected appearance: the assembled carrier PCB (top, to scale)</text>
+<text x="24.0" y="58.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="15" text-anchor="start" fill="#5f6b73" font-weight="normal" >预期外观：装配好的载板 PCB（俯视，按比例）</text>
+<rect x="790.0" y="16.0" width="306.0" height="44.0" rx="6" fill="#fff8e1" stroke="#e0b400" stroke-width="1.2" />
+<text x="943.0" y="34.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="middle" fill="#7a5b00" font-weight="bold" >ILLUSTRATION - not a photo of a built unit</text>
+<text x="943.0" y="52.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="middle" fill="#7a5b00" font-weight="normal" >示意图 —— 非实物照片（尚未制作样机）</text>
+<rect x="35.9" y="107.9" width="660.0" height="528.0" rx="19.799999999999997" fill="#000" stroke="none" stroke-width="1" opacity="0.18"/>
+<rect x="30.0" y="100.0" width="660.0" height="528.0" rx="19.799999999999997" fill="#1f6b35" stroke="#154d26" stroke-width="1.2" />
+<rect x="195.0" y="133.0" width="336.6" height="39.6" rx="6.6" fill="#2f8a4a" stroke="none" stroke-width="0.8" />
+<rect x="56.4" y="172.6" width="46.2" height="145.2" rx="6.6" fill="#2f8a4a" stroke="none" stroke-width="0.8" />
+<circle cx="56.4" cy="601.6" r="19.8" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="56.4" cy="601.6" r="10.6" fill="#0f1a12" stroke="none" stroke-width="1" />
+<circle cx="663.6" cy="601.6" r="19.8" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="663.6" cy="601.6" r="10.6" fill="#0f1a12" stroke="none" stroke-width="1" />
+<circle cx="56.4" cy="126.4" r="19.8" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="56.4" cy="126.4" r="10.6" fill="#0f1a12" stroke="none" stroke-width="1" />
+<circle cx="663.6" cy="126.4" r="19.8" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="663.6" cy="126.4" r="10.6" fill="#0f1a12" stroke="none" stroke-width="1" />
+<rect x="92.7" y="119.8" width="102.3" height="62.7" rx="3.3" fill="#2e8b57" stroke="#1e5e3a" stroke-width="0.8" />
+<circle cx="118.4" cy="145.5" r="15.8" fill="#c8ccd0" stroke="#8a9096" stroke-width="0.8" />
+<path d="M107.9 145.5H129.0" fill="none" stroke="#6b7177" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="103.9" y="168.0" width="29.0" height="10.6" rx="1.9799999999999998" fill="#1e5e3a" stroke="none" stroke-width="0.8" />
+<circle cx="168.7" cy="145.5" r="15.8" fill="#c8ccd0" stroke="#8a9096" stroke-width="0.8" />
+<path d="M158.2 145.5H179.3" fill="none" stroke="#6b7177" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="154.2" y="168.0" width="29.0" height="10.6" rx="1.9799999999999998" fill="#1e5e3a" stroke="none" stroke-width="0.8" />
+<text x="118.4" y="194.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14.52" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >+</text>
+<text x="168.6" y="194.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14.52" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >−</text>
+<text x="143.8" y="112.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="9.899999999999999" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >J1 CHARGER</text>
+<rect x="528.3" y="119.8" width="102.3" height="62.7" rx="3.3" fill="#2e8b57" stroke="#1e5e3a" stroke-width="0.8" />
+<circle cx="554.0" cy="145.5" r="15.8" fill="#c8ccd0" stroke="#8a9096" stroke-width="0.8" />
+<path d="M543.5 145.5H564.6" fill="none" stroke="#6b7177" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="539.5" y="168.0" width="29.0" height="10.6" rx="1.9799999999999998" fill="#1e5e3a" stroke="none" stroke-width="0.8" />
+<circle cx="604.3" cy="145.5" r="15.8" fill="#c8ccd0" stroke="#8a9096" stroke-width="0.8" />
+<path d="M593.8 145.5H614.9" fill="none" stroke="#6b7177" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="589.8" y="168.0" width="29.0" height="10.6" rx="1.9799999999999998" fill="#1e5e3a" stroke="none" stroke-width="0.8" />
+<text x="554.0" y="194.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14.52" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >+</text>
+<text x="604.2" y="194.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="14.52" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >−</text>
+<text x="579.4" y="112.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="9.899999999999999" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >J2 BATTERY</text>
+<rect x="208.2" y="112.5" width="30.4" height="23.8" rx="1.32" fill="#2a2a2a" stroke="none" stroke-width="0.8" />
+<rect x="208.2" y="112.5" width="5.9" height="23.8" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="232.6" y="112.5" width="5.9" height="23.8" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="223.4" y="126.7" font-family="Consolas, 'Courier New', monospace" font-size="5.9399999999999995" text-anchor="middle" fill="#ddd" font-weight="normal" >TVS</text>
+<text x="223.4" y="146.9" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.26" text-anchor="middle" fill="#f4f4f4" font-weight="600" >TVS1</text>
+<rect x="247.8" y="123.1" width="118.8" height="79.2" rx="2.64" fill="#3b4248" stroke="#22272b" stroke-width="0.8" />
+<rect x="258.7" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="271.9" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="285.1" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="298.3" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="311.5" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="324.7" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="337.9" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="351.1" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="274.2" y="150.8" width="66.0" height="23.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<text x="307.2" y="117.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="9.239999999999998" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >Q1</text>
+<rect x="379.8" y="123.1" width="118.8" height="79.2" rx="2.64" fill="#3b4248" stroke="#22272b" stroke-width="0.8" />
+<rect x="390.7" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="403.9" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="417.1" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="430.3" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="443.5" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="456.7" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="469.9" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="483.1" y="127.1" width="4.6" height="71.3" rx="0.0" fill="#59626a" stroke="none" stroke-width="0.8" />
+<rect x="406.2" y="150.8" width="66.0" height="23.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<text x="439.2" y="117.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="9.239999999999998" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >Q2</text>
+<rect x="351.4" y="239.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="351.4" y="206.3" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="375.2" y="239.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="375.2" y="206.3" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="350.1" y="212.9" width="29.0" height="27.1" rx="1.65" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<circle cx="354.7" cy="235.3" r="2.0" fill="#444" stroke="none" stroke-width="1" />
+<text x="364.6" y="228.7" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#bbb" font-weight="normal" >VOM</text>
+<text x="364.6" y="250.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.26" text-anchor="middle" fill="#f4f4f4" font-weight="600" >U3</text>
+<rect x="323.7" y="227.7" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="323.7" y="227.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="333.9" y="227.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="396.3" y="227.7" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="396.3" y="227.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="406.5" y="227.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="330.3" y="243.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R8</text>
+<text x="402.9" y="243.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R7 10M</text>
+<rect x="528.3" y="193.7" width="102.3" height="50.2" rx="2.64" fill="none" stroke="#f4f4f4" stroke-width="0.7" stroke-dasharray="4 3"/>
+<text x="579.4" y="224.1" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.919999999999999" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J3 LOAD</text>
+<text x="579.4" y="236.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="normal" >(option)</text>
+<rect x="53.1" y="280.2" width="42.2" height="21.1" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="53.1" y="280.2" width="7.3" height="21.1" rx="0.0" fill="#d9dde0" stroke="none" stroke-width="0.8" />
+<rect x="88.1" y="280.2" width="7.3" height="21.1" rx="0.0" fill="#d9dde0" stroke="none" stroke-width="0.8" />
+<text x="74.2" y="293.1" font-family="Consolas, 'Courier New', monospace" font-size="5.9399999999999995" text-anchor="middle" fill="#ddd" font-weight="normal" >R005</text>
+<text x="74.2" y="313.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.26" text-anchor="middle" fill="#f4f4f4" font-weight="600" >RS1 shunt</text>
+<circle cx="100.0" cy="296.7" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="100.0" cy="282.2" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<text x="106.6" y="275.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="start" fill="#f4f4f4" font-weight="600" >NT1 NT2</text>
+<rect x="121.1" y="332.3" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="133.6" y="332.3" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="127.3" y="319.8" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="119.1" y="323.7" width="19.1" height="8.6" rx="0.9899999999999999" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<rect x="145.5" y="324.7" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="145.5" y="324.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="155.7" y="324.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="128.3" y="348.8" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="600" >U4 INA180</text>
+<path d="M90.7 287.4C109.2 287.4 115.8 317.8 123.7 319.1" fill="none" stroke="#3ea35c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M57.7 291.4C46.5 317.8 96.0 333.6 133.0 333.6" fill="none" stroke="#3ea35c" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="185.1" y="265.0" width="21.1" height="16.5" rx="1.32" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="185.1" y="265.0" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="202.9" y="265.0" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="211.5" y="265.0" width="21.1" height="16.5" rx="1.32" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="211.5" y="265.0" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="229.3" y="265.0" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="189.7" y="324.4" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="189.7" y="292.1" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="198.7" y="324.4" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="198.7" y="292.1" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="207.8" y="324.4" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="207.8" y="292.1" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="216.8" y="324.4" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="216.8" y="292.1" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="188.4" y="298.7" width="32.3" height="25.7" rx="1.65" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<circle cx="193.0" cy="319.8" r="2.0" fill="#444" stroke="none" stroke-width="1" />
+<text x="204.6" y="313.8" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#bbb" font-weight="normal" >LM5164</text>
+<text x="204.2" y="292.7" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="600" >U2</text>
+<rect x="234.6" y="284.8" width="46.2" height="46.2" rx="9.239999999999998" fill="#2c2f33" stroke="#15171a" stroke-width="0.6" />
+<circle cx="257.7" cy="307.9" r="17.2" fill="#3a3e43" stroke="none" stroke-width="1" />
+<text x="257.7" y="310.5" font-family="Consolas, 'Courier New', monospace" font-size="7.919999999999999" text-anchor="middle" fill="#c8c8c8" font-weight="normal" >680</text>
+<text x="257.7" y="340.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#f4f4f4" font-weight="600" >L1</text>
+<rect x="185.1" y="336.9" width="28.4" height="17.2" rx="1.32" fill="#2a2a2a" stroke="none" stroke-width="0.8" />
+<rect x="185.1" y="336.9" width="5.3" height="17.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="208.2" y="336.9" width="5.3" height="17.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="221.4" y="336.9" width="28.4" height="17.2" rx="1.32" fill="#2a2a2a" stroke="none" stroke-width="0.8" />
+<rect x="221.4" y="336.9" width="5.3" height="17.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="244.5" y="336.9" width="5.3" height="17.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="199.0" y="362.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >D1</text>
+<text x="235.3" y="362.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >D2</text>
+<rect x="257.7" y="340.2" width="17.8" height="10.6" rx="1.32" fill="#2a2a2a" stroke="none" stroke-width="0.8" />
+<rect x="257.7" y="340.2" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="272.2" y="340.2" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="287.4" y="301.3" width="21.1" height="16.5" rx="1.32" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="287.4" y="301.3" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="305.2" y="301.3" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="287.4" y="321.1" width="21.1" height="16.5" rx="1.32" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="287.4" y="321.1" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="305.2" y="321.1" width="3.3" height="16.5" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="314.5" width="8.2" height="13.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="324.7" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="314.5" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="299.3" width="8.2" height="13.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="309.5" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="299.3" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="284.1" width="8.2" height="13.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="294.4" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="224.0" y="284.1" width="8.2" height="3.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="188.4" y="326.7" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="188.4" y="326.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="198.6" y="326.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="205.6" y="326.7" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="205.6" y="326.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="215.8" y="326.7" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="284.1" y="260.0" width="48.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="288.1" y="270.3" width="40.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="298.2" y="279.9" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="314.7" y="279.9" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="308.5" y="254.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J11 AUX 5V</text>
+<rect x="315.1" y="320.6" width="16.8" height="33.5" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="316.4" y="322.6" width="14.1" height="29.6" rx="1.9799999999999998" fill="#262626" stroke="none" stroke-width="0.8" />
+<text x="323.7" y="362.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >JP1</text>
+<rect x="343.5" y="272.9" width="174.9" height="63.4" rx="3.9599999999999995" fill="#c62828" stroke="#8e1b1b" stroke-width="0.8" />
+<rect x="347.8" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="348.1" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="352.7" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >1</text>
+<rect x="364.6" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="364.9" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="369.5" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >2</text>
+<rect x="381.3" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="381.6" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="386.3" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >3</text>
+<rect x="398.1" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="398.4" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="403.0" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >4</text>
+<rect x="414.8" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="415.2" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="419.8" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >5</text>
+<rect x="431.6" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="431.9" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="436.6" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >6</text>
+<rect x="448.4" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="448.7" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="453.3" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >7</text>
+<rect x="465.1" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="465.5" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="470.1" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >8</text>
+<rect x="481.9" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="482.2" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="486.9" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >9</text>
+<rect x="498.7" y="284.8" width="9.9" height="39.6" rx="1.32" fill="#7a1313" stroke="none" stroke-width="0.8" />
+<rect x="499.0" y="286.1" width="9.2" height="17.2" rx="1.32" fill="#ffffff" stroke="none" stroke-width="0.8" />
+<text x="503.6" y="331.0" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#fff" font-weight="normal" >10</text>
+<text x="353.4" y="280.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.27" text-anchor="start" fill="#fff" font-weight="bold" >ON</text>
+<text x="430.9" y="267.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.93" text-anchor="middle" fill="#f4f4f4" font-weight="600" >SW3  1-3 CHEM · 4-9 CELLS · 10 LONG-LIFE</text>
+<rect x="538.2" y="336.7" width="134.0" height="16.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="538.2" y="245.2" width="138.6" height="103.0" rx="3.9599999999999995" fill="#1e4fa3" stroke="#163b7a" stroke-width="0.8" />
+<rect x="587.7" y="287.4" width="26.4" height="26.4" rx="1.32" fill="#121212" stroke="none" stroke-width="0.8" />
+<circle cx="653.7" cy="266.3" r="9.9" fill="#cfd3d6" stroke="none" stroke-width="1" />
+<circle cx="653.7" cy="266.3" r="5.9" fill="#0f1a12" stroke="none" stroke-width="1" />
+<circle cx="546.8" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="563.5" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="580.3" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="597.1" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="613.8" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="630.6" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="647.4" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="664.1" cy="339.6" r="3.0" fill="#d4a72c" stroke="none" stroke-width="1" />
+<text x="607.5" y="324.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.26" text-anchor="middle" fill="#e6eefc" font-weight="bold" >GY-521</text>
+<text x="604.2" y="362.7" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.93" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J10 MPU-6050</text>
+<rect x="315.8" y="497.5" width="335.3" height="16.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="315.8" y="396.9" width="335.3" height="16.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="313.8" y="378.5" width="349.8" height="150.5" rx="3.3" fill="#1565c0" stroke="#0d47a1" stroke-width="0.8" />
+<circle cx="324.4" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="341.1" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="357.9" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="374.7" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="391.4" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="408.2" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="424.9" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="441.7" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="458.5" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="475.2" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="492.0" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="508.8" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="525.5" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="542.3" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="559.1" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="575.8" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="592.6" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="609.3" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="626.1" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="642.9" cy="514.5" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="324.4" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="341.1" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="357.9" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="374.7" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="391.4" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="408.2" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="424.9" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="441.7" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="458.5" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="475.2" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="492.0" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="508.8" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="525.5" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="542.3" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="559.1" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="575.8" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="592.6" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="609.3" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="626.1" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<circle cx="642.9" cy="393.0" r="3.3" fill="#d4a72c" stroke="none" stroke-width="1" />
+<polygon points="465.6,426.0 496.0,456.4 465.6,486.8 435.2,456.4" fill="#1a1a1a" stroke="none" stroke-width="1" stroke-linejoin="round" />
+<circle cx="452.4" cy="456.4" r="2.3" fill="#333" stroke="none" stroke-width="1" />
+<rect x="515.1" y="451.1" width="50.2" height="19.8" rx="9.239999999999998" fill="#d9dde0" stroke="#9aa1a8" stroke-width="0.5" />
+<rect x="645.1" y="426.0" width="36.3" height="50.2" rx="2.64" fill="#cfd3d6" stroke="#8a9096" stroke-width="0.6" />
+<rect x="363.3" y="406.2" width="16.5" height="23.8" rx="1.32" fill="#f2c200" stroke="none" stroke-width="0.8" />
+<rect x="386.4" y="406.2" width="16.5" height="23.8" rx="1.32" fill="#f2c200" stroke="none" stroke-width="0.8" />
+<rect x="579.1" y="476.9" width="23.8" height="23.8" rx="1.9799999999999998" fill="#e8e8e8" stroke="#9aa1a8" stroke-width="0.5" />
+<circle cx="591.0" cy="488.7" r="6.6" fill="#c0c0c0" stroke="none" stroke-width="1" />
+<rect x="317.8" y="425.0" width="16.8" height="67.1" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="614.1" y="417.5" width="10.6" height="5.9" rx="0.0" fill="#ff5252" stroke="none" stroke-width="0.8" />
+<text x="478.8" y="506.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#e3f0ff" font-weight="bold" >STM32F103C8T6 "Blue Pill"</text>
+<text x="327.0" y="416.8" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="start" fill="#e3f0ff" font-weight="bold" >SWD</text>
+<text x="662.9" y="416.8" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.6" text-anchor="middle" fill="#e3f0ff" font-weight="bold" >USB</text>
+<text x="488.7" y="544.8" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="bold" >U1  NO USB WHEN MOUNTED</text>
+<rect x="49.8" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="49.8" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="67.6" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="60.4" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R10A</text>
+<rect x="86.8" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="86.8" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="104.6" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="97.3" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R10B</text>
+<rect x="123.7" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="123.7" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="141.5" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="134.3" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R12A</text>
+<rect x="160.7" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="160.7" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="178.5" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="171.2" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R12B</text>
+<rect x="197.6" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="197.6" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="215.5" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="208.2" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R14A</text>
+<rect x="234.6" y="378.5" width="21.1" height="10.6" rx="1.32" fill="#202020" stroke="none" stroke-width="0.8" />
+<rect x="234.6" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="252.4" y="378.5" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="245.2" y="374.6" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >R14B</text>
+<rect x="49.8" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="49.8" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="60.0" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="73.6" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="73.6" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="83.8" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="97.3" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="97.3" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="107.5" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="121.1" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="121.1" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="131.3" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="144.8" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="144.8" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="155.1" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="168.6" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="168.6" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="178.8" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="192.4" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="192.4" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="202.6" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="216.1" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="216.1" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="226.3" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="239.9" y="404.6" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="239.9" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="250.1" y="404.6" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="49.8" y="423.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="start" fill="#f4f4f4" font-weight="600" >R11 R13 R15   C5-C10 at the ADC pins</text>
+<rect x="51.1" y="472.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="51.1" y="440.6" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="60.1" y="472.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="60.1" y="440.6" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="69.2" y="472.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="69.2" y="440.6" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="78.2" y="472.9" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="78.2" y="440.6" width="2.8" height="6.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="49.8" y="447.2" width="32.3" height="25.7" rx="1.65" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<circle cx="54.4" cy="468.3" r="2.0" fill="#444" stroke="none" stroke-width="1" />
+<text x="66.0" y="462.3" font-family="Consolas, 'Courier New', monospace" font-size="6.27" text-anchor="middle" fill="#bbb" font-weight="normal" >LM393</text>
+<text x="65.6" y="489.4" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >U5</text>
+<rect x="101.3" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="113.8" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="107.5" y="450.5" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="99.3" y="454.4" width="19.1" height="8.6" rx="0.9899999999999999" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<text x="109.2" y="476.9" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >U6</text>
+<rect x="134.3" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="146.8" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="140.6" y="450.5" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="132.3" y="454.4" width="19.1" height="8.6" rx="0.9899999999999999" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<text x="142.2" y="476.9" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >Q3</text>
+<rect x="167.3" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="179.8" y="463.0" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="173.5" y="450.5" width="2.6" height="4.0" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="165.3" y="454.4" width="19.1" height="8.6" rx="0.9899999999999999" fill="#1d1d1d" stroke="none" stroke-width="0.8" />
+<text x="175.2" y="476.9" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >Q4</text>
+<rect x="198.3" y="451.1" width="17.8" height="10.6" rx="1.32" fill="#2a2a2a" stroke="none" stroke-width="0.8" />
+<rect x="198.3" y="451.1" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="212.8" y="451.1" width="3.3" height="10.6" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="206.9" y="476.9" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="middle" fill="#f4f4f4" font-weight="600" >D3</text>
+<rect x="228.0" y="452.1" width="13.2" height="8.2" rx="0.9899999999999999" fill="#c9a66b" stroke="none" stroke-width="0.8" />
+<rect x="228.0" y="452.1" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="238.2" y="452.1" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="247.8" y="452.1" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="247.8" y="452.1" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="258.0" y="452.1" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="49.8" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="49.8" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="60.0" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="72.2" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="72.2" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="82.5" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="94.7" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="94.7" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="104.9" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="117.1" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="117.1" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="127.3" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="139.6" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="139.6" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="149.8" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="162.0" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="162.0" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="172.2" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="184.4" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="184.4" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="194.7" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="206.9" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="206.9" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="217.1" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="229.3" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="229.3" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="239.6" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="251.8" y="502.3" width="13.2" height="8.2" rx="0.9899999999999999" fill="#222" stroke="none" stroke-width="0.8" />
+<rect x="251.8" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<rect x="262.0" y="502.3" width="3.0" height="8.2" rx="0.0" fill="#cfd3d6" stroke="none" stroke-width="0.8" />
+<text x="49.8" y="521.1" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="6.5" text-anchor="start" fill="#f4f4f4" font-weight="600" >R5 R6 R9 R16-R18 R21-R24</text>
+<rect x="44.5" y="527.7" width="145.2" height="17.2" rx="1.9799999999999998" fill="none" stroke="#f4f4f4" stroke-width="0.6" />
+<text x="49.8" y="540.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="7.589999999999999" text-anchor="start" fill="#f4f4f4" font-weight="bold" >CLASS  □A  ☑B  □C</text>
+<rect x="96.0" y="580.1" width="81.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="100.0" y="590.4" width="73.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="110.1" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="126.6" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="143.1" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="159.6" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="136.9" y="574.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J4 NTC</text>
+<rect x="188.4" y="580.1" width="48.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="192.4" y="590.4" width="40.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="202.5" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="219.0" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="212.8" y="574.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J5 TH</text>
+<rect x="247.8" y="580.1" width="48.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="251.8" y="590.4" width="40.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="261.9" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="278.4" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="272.2" y="574.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J6 WATER</text>
+<rect x="307.2" y="580.1" width="147.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="311.2" y="590.4" width="139.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="321.3" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="337.8" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="354.3" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="370.8" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="387.3" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="403.8" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="420.3" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="436.8" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="381.1" y="574.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J7 PANEL</text>
+<rect x="465.6" y="580.1" width="81.8" height="37.9" rx="1.9799999999999998" fill="#f3efe4" stroke="#b9b2a0" stroke-width="0.6" />
+<rect x="469.6" y="590.4" width="73.9" height="23.8" rx="1.32" fill="#e6e0cf" stroke="none" stroke-width="0.8" />
+<rect x="479.7" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="496.2" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="512.7" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="529.2" y="600.0" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="506.5" y="574.5" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J9 BME280</text>
+<rect x="564.6" y="591.4" width="50.3" height="16.8" rx="1.32" fill="#111" stroke="none" stroke-width="0.8" />
+<rect x="571.2" y="597.7" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="588.0" y="597.7" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<rect x="604.7" y="597.7" width="4.2" height="4.2" rx="0.0" fill="#d4a72c" stroke="none" stroke-width="0.8" />
+<text x="589.7" y="581.8" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="8.25" text-anchor="middle" fill="#f4f4f4" font-weight="600" >J8 UART</text>
+<text x="303.9" y="375.2" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="9.899999999999999" text-anchor="start" fill="#f4f4f4" font-weight="bold" >BATTERY GUARDIAN  carrier rev 0.1</text>
+<path d="M30 654H162" fill="none" stroke="#1b1b1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M30 648v12M162 648v12" fill="none" stroke="#1b1b1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="96.0" y="674.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1b1b1b" font-weight="normal" >20 mm</text>
+<text x="360.0" y="674.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="middle" fill="#5f6b73" font-weight="normal" >board 100 × 80 mm, 2 layers, 4 × M3 / 板子 100 × 80 mm，2 层，4 个 M3 孔</text>
+<path d="M142.2 152.8L714.0 126.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="142.2" cy="152.8" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="130.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >J1 CHARGER, J2 BATTERY: 7.62 mm terminals</text>
+<text x="720.0" y="147.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >J1 充电器、J2 电池：7.62 mm 接线端子</text>
+<path d="M366.6 126.4L714.0 180.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="366.6" cy="126.4" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="184.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Wide copper charge path, both layers</text>
+<text x="720.0" y="201.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >宽铜充电通路，双层</text>
+<path d="M439.2 166.0L714.0 234.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="439.2" cy="166.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="238.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Q1 Q2 back to back, clip-on heatsinks</text>
+<text x="720.0" y="255.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >Q1、Q2 背靠背，卡式散热片</text>
+<path d="M76.2 291.4L714.0 288.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="76.2" cy="291.4" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="292.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Shunt RS1 + INA180, Kelvin tracks</text>
+<text x="720.0" y="309.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >分流电阻 RS1 + INA180，开尔文走线</text>
+<path d="M257.7 307.9L714.0 342.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="257.7" cy="307.9" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="346.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >LM5164 buck: 6-100 V in, 5 V out</text>
+<text x="720.0" y="363.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >LM5164 降压：输入 6-100 V，输出 5 V</text>
+<path d="M426.0 304.6L714.0 396.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="426.0" cy="304.6" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="400.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >DIP switch: chemistry, cells, long-life</text>
+<text x="720.0" y="417.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >拨码开关：化学类型、电芯数、长寿命模式</text>
+<path d="M604.2 298.0L714.0 450.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="604.2" cy="298.0" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="454.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >MPU-6050 (GY-521), screwed down</text>
+<text x="720.0" y="471.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >MPU-6050（GY-521），用螺丝固定</text>
+<path d="M465.6 456.4L714.0 504.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="465.6" cy="456.4" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="508.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Blue Pill in two 1 × 20 sockets</text>
+<text x="720.0" y="525.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >Blue Pill 插在两条 1 × 20 排母上</text>
+<path d="M65.6 459.7L714.0 558.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="65.6" cy="459.7" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="562.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >LM393 + TL431 hardware over-voltage cut-off</text>
+<text x="720.0" y="579.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >LM393 + TL431 硬件过压切断</text>
+<path d="M379.8 601.6L714.0 612.0" fill="none" stroke="#5f6b73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<circle cx="379.8" cy="601.6" r="3.0" fill="#5f6b73" stroke="none" stroke-width="1" />
+<text x="720.0" y="616.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="12.5" text-anchor="start" fill="#1b1b1b" font-weight="600" >Sensor and panel connectors along the bottom</text>
+<text x="720.0" y="633.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >传感器和面板连接器在板子下边</text>
+<text x="720.0" y="660.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >Class B shown (24 V). Class A / C change only a</text>
+<text x="720.0" y="676.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >few values: hardware/altium/README.md §7.</text>
+<text x="720.0" y="694.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11.5" text-anchor="start" fill="#5f6b73" font-weight="normal" >图示为 B 级（24 V）；A / C 级只换少量阻值。</text>
+<text x="24.0" y="746.0" font-family="Segoe UI, 'Microsoft YaHei', 'PingFang SC', 'Noto Sans CJK SC', Arial, sans-serif" font-size="11" text-anchor="start" fill="#5f6b73" font-weight="normal" >Positions follow the placement zones of tools/gen_altium.py; the real layout is done in Altium. tools/gen_appearance.py</text>
+</svg>

@@ -17,6 +17,10 @@ flooded / gel), NiMH and custom batteries from 1 cell up to about 100 V
                   buzzer, LEDs, button, DIP switch, serial console
 ```
 
+![Expected appearance of the finished device (illustration)](docs/images/11_device_closed.svg)
+
+*Illustration of the expected finished device, drawn from the design. It is not a photo: no unit has been built yet.* Inside the box: [12_device_open.svg](docs/images/12_device_open.svg); the assembled PCB: [13_pcb_top.svg](docs/images/13_pcb_top.svg).
+
 ![Block diagram](docs/images/01_block_diagram.svg)
 
 Circuit diagrams and wiring pictures: [docs/images/](docs/images/README.md).
@@ -230,8 +234,8 @@ What it does **not** do (by design):
 | `tests/host` | PC tests with a battery simulator |
 | `tests/target` | cross-build script (zig) |
 | `hardware` | bill of materials, pin map, **`altium/`: carrier PCB package for Altium Designer 15** (netlist, board DXF, footprints, rules, layout guide) |
-| `docs` | 9 chapters, `images/` (10 circuit, wiring and state drawings) + `datasheets/` (27 original PDFs, FACTS.md with page references) |
-| `tools` | PCB generator (`gen_altium.py`), diagram generator (`gen_diagrams.py`), NTC table generator, ELF size tool, Keil project generator, offline kit downloader |
+| `docs` | 9 chapters, `images/` (10 circuit, wiring and state drawings + 3 appearance illustrations) + `datasheets/` (27 original PDFs, FACTS.md with page references) |
+| `tools` | PCB generator (`gen_altium.py`), diagram generators (`gen_diagrams.py`, `gen_appearance.py`), NTC table generator, ELF size tool, Keil project generator, offline kit downloader |
 
 ## Quick commands
 
@@ -241,6 +245,7 @@ powershell -ExecutionPolicy Bypass -File tests\target\build_fw.ps1   # firmware 
 python tools\keil\gen_keil_project.py                                # regenerate the Keil project
 python tools\gen_altium.py                                            # regenerate the Altium PCB package
 python tools\gen_diagrams.py                                          # regenerate docs\images\*.svg
+python tools\gen_appearance.py                                        # regenerate the appearance illustrations
 powershell -ExecutionPolicy Bypass -File tools\offline\fetch_offline_kit.ps1   # once, while online
 ```
 

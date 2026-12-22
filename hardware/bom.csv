@@ -42,7 +42,7 @@ SW3,1,DIP switch,10 positions,DIP-20,all,0.30,chemistry / cells / long-life
 LED1 LED2,2,LED,red / green 3 mm + 330 Ohm,THT,all,0.05,
 BZ1,1,Buzzer,active 5 V,12 mm,all,0.20,+ NPN MMBT3904 + 1N4148
 J1 J2 J3,3,Power connector,XT60 or Anderson SB50 (keyed),-,all,0.60,charger / battery / load
-BOX1,1,Enclosure,IP65 ABS light grey ~115x90x55 mm,-,all,3.00,larger if battery inside
+BOX1,1,Enclosure,IP65 ABS light grey ~160x120x70 mm (PCB build; ~115x90x55 is enough on perfboard),-,all,4.00,larger if battery inside
 GL1-4,4,Cable gland,PG7 / M12 IP68,-,all,0.25,bottom side only
 VENT1,1,Breather vent,M12 ePTFE membrane,-,all,1.00,pressure / humidity equalisation
 PCB1,1,Carrier PCB,2-layer 100 x 80 mm (hardware/altium),-,all,4.00,1 of a 5-board order incl. shipping share [UNCONFIRMED]

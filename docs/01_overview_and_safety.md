@@ -4,6 +4,10 @@
 
 ## What Battery Guardian is
 
+![Expected appearance of the finished device (illustration)](images/11_device_closed.svg)
+
+*Illustration of the expected finished device, drawn from the design. It is not a photo: no unit has been built yet.*
+
 A small, low-cost box (≈ 35–45 USD of parts on the carrier PCB, ≈ 30 USD on perfboard) that sits **between a battery
 charger and a battery**. Every 100 ms it measures:
 - the battery voltage and charge current;
