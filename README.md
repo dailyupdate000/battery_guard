@@ -27,6 +27,8 @@ Circuit diagrams and wiring pictures: [docs/images/](docs/images/README.md).
 
 **Start here:** [docs/01_overview_and_safety.md](docs/01_overview_and_safety.md)
 
+**How every function works, with its principle, numbers and sources:** [docs/10_functions_explained.md](docs/10_functions_explained.md)
+
 ## Contents
 
 1. [Requirements](#requirements): what the device must do, and how each requirement is met
@@ -234,7 +236,7 @@ What it does **not** do (by design):
 | `tests/host` | PC tests with a battery simulator |
 | `tests/target` | cross-build script (zig) |
 | `hardware` | bill of materials, pin map, **`altium/`: carrier PCB package for Altium Designer 15** (netlist, board DXF, footprints, rules, layout guide) |
-| `docs` | 9 chapters, `images/` (10 circuit, wiring and state drawings + 3 appearance illustrations) + `datasheets/` (22 original PDFs, FACTS.md with page references) |
+| `docs` | 10 chapters, `images/` (10 circuit, wiring and state drawings + 3 appearance illustrations) + `datasheets/` (22 original PDFs, FACTS.md with page references) |
 | `tools` | PCB generator (`gen_altium.py`), diagram generators (`gen_diagrams.py`, `gen_appearance.py`), NTC table generator, ELF size tool, Keil project generator, offline kit downloader |
 
 ## Quick commands

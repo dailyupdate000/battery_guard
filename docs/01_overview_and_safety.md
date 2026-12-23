@@ -70,4 +70,5 @@ up or use it.
 | [07 Unconfirmed](07_unconfirmed.md) | everything not yet proven |
 | [09 Charger connection](09_charger_connection.md) | where it goes, wiring mistakes, which chargers work, ease of use, lid label, troubleshooting |
 | [08 Roadmap](08_roadmap.md) | possible next steps |
+| [10 Functions explained](10_functions_explained.md) | every function: what it does, why it works, its numbers with sources, its code and its tests |
 | [datasheets/](datasheets/) | 22 original PDF documents (STM32 manuals: download from st.com) + FACTS.md (values with page numbers) |

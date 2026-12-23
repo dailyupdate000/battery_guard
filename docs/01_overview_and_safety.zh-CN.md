@@ -70,4 +70,5 @@
 | [07 未确认事项](07_unconfirmed.zh-CN.md) | 所有尚未证实的内容 |
 | [09 充电器连接](09_charger_connection.zh-CN.md) | 安装位置、接线错误、哪些充电器可用、易用性、盒盖标签、故障排查 |
 | [08 路线图](08_roadmap.zh-CN.md) | 可能的后续步骤 |
+| [10 功能详解](10_functions_explained.zh-CN.md) | 每个功能：作用、原理、带来源的数值、代码位置和测试 |
 | [datasheets/](datasheets/) | 22 份原版 PDF 文档（STM32 手册请从 st.com 下载）+ FACTS.md（带页码的数值） |

@@ -26,6 +26,8 @@
 
 **从这里开始：** [docs/01_overview_and_safety.zh-CN.md](docs/01_overview_and_safety.zh-CN.md)
 
+**每个功能如何工作（原理、数值和来源）：** [docs/10_functions_explained.zh-CN.md](docs/10_functions_explained.zh-CN.md)
+
 ## 目录
 
 1. [需求](#需求)：设备必须做到什么，以及每条需求如何实现
@@ -232,7 +234,7 @@ Keil MDK、CubeProgrammer 和 ST-Link 驱动需要登录或填写网页表单，
 | `tests/host` | 带电池模拟器的 PC 测试 |
 | `tests/target` | 交叉编译脚本（zig） |
 | `hardware` | 物料清单、引脚映射、**`altium/`：Altium Designer 15 用的载板 PCB 资料包**（网表、板框 DXF、封装、规则、布局指南） |
-| `docs` | 9 个章节、`images/`（10 张电路、接线和状态图 + 3 张外观示意图）+ `datasheets/`（22 份原版 PDF，带页码引用的 FACTS.md） |
+| `docs` | 10 个章节、`images/`（10 张电路、接线和状态图 + 3 张外观示意图）+ `datasheets/`（22 份原版 PDF，带页码引用的 FACTS.md） |
 | `tools` | PCB 生成器（`gen_altium.py`）、图纸生成器（`gen_diagrams.py`、`gen_appearance.py`）、NTC 表生成器、ELF 大小统计工具、Keil 工程生成器、离线工具包下载器 |
 
 ## 快捷命令
