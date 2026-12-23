@@ -1,52 +1,66 @@
 /*
  * hal_stm32f4.c -- hal.h for the STM32F429 (1 MB or 2 MB flash parts, e.g.
- * STM32F429ZIT6 on NUCLEO-F429ZI, STM32F429VIT6). Register level.
- * Reference: RM0090 and DS9405 (docs/datasheets/).
+ * STM32F429ZIT6 on NUCLEO-F429ZI, STM32F429VIT6), written with ST's STM32F4
+ * HAL (firmware/third_party/stm32f4xx_hal_driver, v1.8.6).
+ * Reference: RM0090 and DS9405 (download from st.com, docs/datasheets/README.md).
  *
  * Same pins as the STM32F103 version (port/common/board_pins.h), so the same
- * wiring works on both. Clock: internal HSI 16 MHz, no PLL.
+ * wiring works on both. Clock: internal HSI 16 MHz, no PLL. SystemInit()
+ * (FPU access) and SystemCoreClock come from ST's system_stm32f4xx.c.
  *
  * NOT for the 32F429I-DISCOVERY kit as is: there PA1..PA7, PB0/PB1, PB12..14
  * and PC13 are wired to the LCD / SDRAM / gyro (docs/07_unconfirmed.md).
  */
-#include "stm32f4xx.h"
+#include "stm32f4xx_hal.h"
 #include "hal.h"
 #include "board_pins.h"
 
-uint32_t SystemCoreClock = 16000000u;
+#define PINMASK(p) ((uint16_t)(1u << (p)))
 
-static volatile uint32_t s_ms;
-void SysTick_Handler(void) { s_ms++; }
-uint32_t hal_millis(void) { return s_ms; }
-void hal_idle(void) { __WFI(); }
+static UART_HandleTypeDef s_uart;
+static I2C_HandleTypeDef  s_i2c;
+static ADC_HandleTypeDef  s_adc;
+static IWDG_HandleTypeDef s_iwdg;
 
-void SystemInit(void)
+/* -------------------------------------------------------------- time */
+void SysTick_Handler(void) { HAL_IncTick(); }
+uint32_t hal_millis(void) { return HAL_GetTick(); }
+void hal_idle(void) { HAL_PWR_EnterSLEEPMode(PWR_MAINREGULATOR_ON, PWR_SLEEPENTRY_WFI); }
+
+static void clock_init(void)
 {
-#if (__FPU_PRESENT == 1) && (__FPU_USED == 1)
-    SCB->CPACR |= (3UL << 20) | (3UL << 22);       /* FPU access (compiler may use it) */
-#endif
-    RCC->CR |= RCC_CR_HSION;
-    while (!(RCC->CR & RCC_CR_HSIRDY)) {}
-    RCC->CFGR = 0;                                 /* HSI, all prescalers /1 */
-    FLASH->ACR = FLASH_ACR_ICEN | FLASH_ACR_DCEN;  /* 0 wait states at 16 MHz */
+    /* HSI 16 MHz, no PLL, all prescalers /1, 0 wait states at 16 MHz */
+    RCC_OscInitTypeDef osc = {0};
+    osc.OscillatorType = RCC_OSCILLATORTYPE_HSI;
+    osc.HSIState = RCC_HSI_ON;
+    osc.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
+    osc.PLL.PLLState = RCC_PLL_NONE;
+    (void)HAL_RCC_OscConfig(&osc);
+
+    RCC_ClkInitTypeDef clk = {0};
+    clk.ClockType = RCC_CLOCKTYPE_SYSCLK | RCC_CLOCKTYPE_HCLK | RCC_CLOCKTYPE_PCLK1 | RCC_CLOCKTYPE_PCLK2;
+    clk.SYSCLKSource = RCC_SYSCLKSOURCE_HSI;
+    clk.AHBCLKDivider = RCC_SYSCLK_DIV1;
+    clk.APB1CLKDivider = RCC_HCLK_DIV1;
+    clk.APB2CLKDivider = RCC_HCLK_DIV1;
+    (void)HAL_RCC_ClockConfig(&clk, FLASH_LATENCY_0);
 }
 
 /* -------------------------------------------------------------- GPIO */
-enum { M_IN = 0, M_OUT = 1, M_AF = 2, M_AN = 3 };
-
-static void gpio_cfg(GPIO_TypeDef *g, unsigned pin, unsigned mode, unsigned pull_up, unsigned od, unsigned af)
+static void gpio_init(GPIO_TypeDef *port, uint16_t pins, uint32_t mode, uint32_t pull, uint32_t af)
 {
-    g->MODER   = (g->MODER & ~(3u << (pin * 2))) | (mode << (pin * 2));
-    g->PUPDR   = (g->PUPDR & ~(3u << (pin * 2))) | ((pull_up ? 1u : 0u) << (pin * 2));
-    g->OTYPER  = (g->OTYPER & ~(1u << pin)) | ((od ? 1u : 0u) << pin);
-    g->OSPEEDR &= ~(3u << (pin * 2));               /* low speed: less EMI */
-    volatile uint32_t *afr = &g->AFR[pin >> 3];
-    *afr = (*afr & ~(0xFu << ((pin & 7u) * 4))) | (af << ((pin & 7u) * 4));
+    GPIO_InitTypeDef g = {0};
+    g.Pin = pins;
+    g.Mode = mode;
+    g.Pull = pull;
+    g.Speed = GPIO_SPEED_FREQ_LOW;                 /* low speed: less EMI */
+    g.Alternate = af;
+    HAL_GPIO_Init(port, &g);
 }
 
 static void pin_write(GPIO_TypeDef *g, unsigned pin, bool high)
 {
-    g->BSRR = high ? (1u << pin) : (1u << (pin + 16u));
+    HAL_GPIO_WritePin(g, PINMASK(pin), high ? GPIO_PIN_SET : GPIO_PIN_RESET);
 }
 
 void hal_out(int which, bool on)
@@ -62,25 +76,26 @@ void hal_out(int which, bool on)
     }
 }
 
-bool hal_button(void) { return (GPIOA->IDR & (1u << PIN_BUTTON)) == 0; }
+bool hal_button(void) { return HAL_GPIO_ReadPin(GPIOA, PINMASK(PIN_BUTTON)) == GPIO_PIN_RESET; }
 
 uint16_t hal_dip_read(void)
 {
     uint16_t v = 0;
     for (int i = 0; i < 10; i++) {
         GPIO_TypeDef *g = k_dip_port[i] ? GPIOB : GPIOA;
-        if (!(g->IDR & (1u << k_dip_pin[i]))) v |= (uint16_t)(1u << i);
+        if (HAL_GPIO_ReadPin(g, PINMASK(k_dip_pin[i])) == GPIO_PIN_RESET) v |= (uint16_t)(1u << i);
     }
     return v;
 }
 
 static volatile uint16_t s_shock;
 static volatile uint32_t s_shock_last;
-void EXTI9_5_IRQHandler(void)
+void EXTI9_5_IRQHandler(void) { HAL_GPIO_EXTI_IRQHandler(PINMASK(PIN_SHOCK)); }
+void HAL_GPIO_EXTI_Callback(uint16_t pin)
 {
-    if (EXTI->PR & (1u << PIN_SHOCK)) {
-        EXTI->PR = 1u << PIN_SHOCK;
-        if (s_ms - s_shock_last >= 5u) { s_shock++; s_shock_last = s_ms; }
+    if (pin == PINMASK(PIN_SHOCK)) {
+        uint32_t now = HAL_GetTick();
+        if (now - s_shock_last >= 5u) { s_shock++; s_shock_last = now; }
     }
 }
 uint16_t hal_shock_pulses(void)
@@ -92,22 +107,27 @@ uint16_t hal_shock_pulses(void)
 }
 
 /* --------------------------------------------------------------- ADC */
-static uint16_t adc_one(uint8_t ch)
+static const uint32_t k_adc_ch[ADC_COUNT] = {        /* PA0..PA5 = ADC123_IN0..IN5 */
+    ADC_CHANNEL_0, ADC_CHANNEL_1, ADC_CHANNEL_2, ADC_CHANNEL_3, ADC_CHANNEL_4, ADC_CHANNEL_5 };
+
+static uint16_t adc_one(void)
 {
-    ADC1->SQR3 = ch;
-    ADC1->CR2 |= ADC_CR2_SWSTART;
-    uint32_t n = 100000u;
-    while (!(ADC1->SR & ADC_SR_EOC)) if (!--n) return 0xFFFF;
-    return (uint16_t)ADC1->DR;
+    if (HAL_ADC_Start(&s_adc) != HAL_OK) return 0xFFFF;
+    if (HAL_ADC_PollForConversion(&s_adc, 2u) != HAL_OK) { (void)HAL_ADC_Stop(&s_adc); return 0xFFFF; }
+    return (uint16_t)HAL_ADC_GetValue(&s_adc);
 }
 
 void hal_adc_read(uint16_t raw[ADC_COUNT])
 {
     for (int i = 0; i < ADC_COUNT; i++) {
+        ADC_ChannelConfTypeDef ch = {0};
+        ch.Channel = k_adc_ch[i];
+        ch.Rank = 1;
+        ch.SamplingTime = ADC_SAMPLETIME_480CYCLES;
+        bool bad = HAL_ADC_ConfigChannel(&s_adc, &ch) != HAL_OK;
         uint32_t sum = 0;
-        bool bad = false;
-        for (int k = 0; k < 16; k++) {
-            uint16_t v = adc_one((uint8_t)i);           /* PA0..PA5 = ADC123_IN0..IN5 */
+        for (int k = 0; k < 16 && !bad; k++) {
+            uint16_t v = adc_one();
             if (v == 0xFFFF) bad = true;
             sum += v;
         }
@@ -117,31 +137,44 @@ void hal_adc_read(uint16_t raw[ADC_COUNT])
 
 static void adc_init(void)
 {
-    ADC->CCR = 0;                                  /* ADCPRE = PCLK2 / 2 = 8 MHz */
-    ADC1->SMPR2 = 0x3FFFFFFFu;                     /* 480 cycles on channels 0..9 */
-    ADC1->SMPR1 = 0x07FFFFFFu;
-    ADC1->CR1 = 0;                                 /* 12 bit                     */
-    ADC1->CR2 = ADC_CR2_ADON;
-    for (volatile int i = 0; i < 1000; i++) {}
+    s_adc.Instance = ADC1;
+    s_adc.Init.ClockPrescaler = ADC_CLOCK_SYNC_PCLK_DIV2;   /* 8 MHz */
+    s_adc.Init.Resolution = ADC_RESOLUTION_12B;
+    s_adc.Init.ScanConvMode = DISABLE;
+    s_adc.Init.ContinuousConvMode = DISABLE;
+    s_adc.Init.DiscontinuousConvMode = DISABLE;
+    s_adc.Init.ExternalTrigConvEdge = ADC_EXTERNALTRIGCONVEDGE_NONE;
+    s_adc.Init.ExternalTrigConv = ADC_SOFTWARE_START;
+    s_adc.Init.DataAlign = ADC_DATAALIGN_RIGHT;
+    s_adc.Init.NbrOfConversion = 1;
+    s_adc.Init.DMAContinuousRequests = DISABLE;
+    s_adc.Init.EOCSelection = ADC_EOC_SINGLE_CONV;
+    (void)HAL_ADC_Init(&s_adc);
 }
 
 /* -------------------------------------------------------------- UART */
 #define RX_SIZE 64u
 static volatile uint8_t s_rx[RX_SIZE];
 static volatile uint8_t s_rx_head, s_rx_tail;
+static uint8_t s_rx_byte;
 
-void USART1_IRQHandler(void)
+static void uart_rx_arm(void) { (void)HAL_UART_Receive_IT(&s_uart, &s_rx_byte, 1); }
+
+void USART1_IRQHandler(void) { HAL_UART_IRQHandler(&s_uart); }
+
+void HAL_UART_RxCpltCallback(UART_HandleTypeDef *h)
 {
-    uint32_t sr = USART1->SR;
-    if (sr & (USART_SR_RXNE | USART_SR_ORE)) {
-        uint8_t ch = (uint8_t)USART1->DR;
-        uint8_t next = (uint8_t)((s_rx_head + 1u) % RX_SIZE);
-        if (next != s_rx_tail) { s_rx[s_rx_head] = ch; s_rx_head = next; }
-    }
+    if (h != &s_uart) return;
+    uint8_t next = (uint8_t)((s_rx_head + 1u) % RX_SIZE);
+    if (next != s_rx_tail) { s_rx[s_rx_head] = s_rx_byte; s_rx_head = next; }
+    uart_rx_arm();
 }
+
+void HAL_UART_ErrorCallback(UART_HandleTypeDef *h) { if (h == &s_uart) uart_rx_arm(); }
 
 int hal_uart_getc(void)
 {
+    if (s_uart.RxState == HAL_UART_STATE_READY) uart_rx_arm();
     if (s_rx_tail == s_rx_head) return -1;
     int ch = s_rx[s_rx_tail];
     s_rx_tail = (uint8_t)((s_rx_tail + 1u) % RX_SIZE);
@@ -150,25 +183,70 @@ int hal_uart_getc(void)
 
 void hal_uart_write(const char *s, size_t len)
 {
-    for (size_t i = 0; i < len; i++) {
-        uint32_t n = 40000u;
-        while (!(USART1->SR & USART_SR_TXE)) { if (!--n) return; }
-        USART1->DR = (uint8_t)s[i];
-        IWDG->KR = 0xAAAAu;
+    while (len) {
+        uint16_t n = (uint16_t)(len > 32u ? 32u : len);
+        if (HAL_UART_Transmit(&s_uart, (const uint8_t *)s, n, 10u) != HAL_OK) return;
+        HAL_IWDG_Refresh(&s_iwdg);
+        s += n; len -= n;
     }
 }
 
-/* --------------------------------------------------------------- I2C */
-static void i2c_hw_init(void)
+static void uart_init(void)
 {
-    /* 100 kHz at PCLK1 = 16 MHz: CCR = 16 MHz / 200 kHz = 80, TRISE = 17 */
-    I2C1->CR1 = 0;
-    I2C1->CR2 = 16;
-    I2C1->CCR = 80;
-    I2C1->TRISE = 17;
-    I2C1->CR1 = I2C_CR1_PE;
+    s_uart.Instance = USART1;                        /* 115200 8N1, BRR from PCLK2 = 16 MHz */
+    s_uart.Init.BaudRate = 115200;
+    s_uart.Init.WordLength = UART_WORDLENGTH_8B;
+    s_uart.Init.StopBits = UART_STOPBITS_1;
+    s_uart.Init.Parity = UART_PARITY_NONE;
+    s_uart.Init.Mode = UART_MODE_TX_RX;
+    s_uart.Init.HwFlowCtl = UART_HWCONTROL_NONE;
+    s_uart.Init.OverSampling = UART_OVERSAMPLING_16;
+    (void)HAL_UART_Init(&s_uart);
+    HAL_NVIC_SetPriority(USART1_IRQn, 2, 0);
+    HAL_NVIC_EnableIRQ(USART1_IRQn);
+    uart_rx_arm();
 }
-#include "i2c_v1_impl.h"
+
+/* --------------------------------------------------------------- I2C */
+#define I2C_TIMEOUT_MS 10u
+
+static void i2c_setup(void)
+{
+    s_i2c.Instance = I2C1;                           /* 100 kHz, 7-bit addresses */
+    s_i2c.Init.ClockSpeed = 100000;
+    s_i2c.Init.DutyCycle = I2C_DUTYCYCLE_2;
+    s_i2c.Init.OwnAddress1 = 0;
+    s_i2c.Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
+    s_i2c.Init.DualAddressMode = I2C_DUALADDRESS_DISABLE;
+    s_i2c.Init.GeneralCallMode = I2C_GENERALCALL_DISABLE;
+    s_i2c.Init.NoStretchMode = I2C_NOSTRETCH_DISABLE;
+    (void)HAL_I2C_Init(&s_i2c);
+}
+
+static void i2c_fail(void)
+{
+    (void)HAL_I2C_DeInit(&s_i2c);
+    __HAL_RCC_I2C1_FORCE_RESET();
+    __HAL_RCC_I2C1_RELEASE_RESET();
+    i2c_setup();
+}
+
+bool hal_i2c_write(uint8_t addr, const uint8_t *data, size_t len)
+{
+    if (HAL_I2C_Master_Transmit(&s_i2c, (uint16_t)(addr << 1), (uint8_t *)data, (uint16_t)len,
+                                I2C_TIMEOUT_MS) == HAL_OK) return true;
+    i2c_fail();
+    return false;
+}
+
+bool hal_i2c_read_reg(uint8_t addr, uint8_t reg, uint8_t *data, size_t len)
+{
+    if (!len) return true;
+    if (HAL_I2C_Mem_Read(&s_i2c, (uint16_t)(addr << 1), reg, I2C_MEMADD_SIZE_8BIT, data, (uint16_t)len,
+                         I2C_TIMEOUT_MS) == HAL_OK) return true;
+    i2c_fail();
+    return false;
+}
 
 /* ------------------------------------------------------------- flash */
 /* Sectors 10 and 11, 128 KB each, at 0x080C0000 and 0x080E0000 (RM0090
@@ -176,44 +254,28 @@ static void i2c_hw_init(void)
  * script ends the code at 768 KB. Only the first 2 KB of each sector are
  * used, so a compaction (erase) is as rare as on the F103. Erasing a
  * 128 KB sector stalls the CPU for 1 s typ., 2 s max (DS9405 Table 48,
- * PSIZE x32): the watchdog
- * is set to >= 5 s on this MCU (iwdg_init). */
+ * PSIZE x32): the watchdog is set to >= 5 s on this MCU (iwdg_init).
+ * HAL_FLASHEx_Erase also flushes the instruction / data caches. */
 #define FLASH_BANK_SIZE  2048u
 static const uint32_t k_sector_addr[2] = { 0x080C0000u, 0x080E0000u };
-static const uint32_t k_sector_num[2]  = { 10u, 11u };
+static const uint32_t k_sector_num[2]  = { FLASH_SECTOR_10, FLASH_SECTOR_11 };
 
 uint32_t    hal_flash_bank_size(void) { return FLASH_BANK_SIZE; }
 const void *hal_flash_bank_ptr(int bank) { return (const void *)k_sector_addr[bank & 1]; }
 
-static void flash_unlock(void)
-{
-    if (FLASH->CR & FLASH_CR_LOCK) { FLASH->KEYR = 0x45670123u; FLASH->KEYR = 0xCDEF89ABu; }
-}
-#define FLASH_ERR (FLASH_SR_PGSERR | FLASH_SR_PGPERR | FLASH_SR_PGAERR | FLASH_SR_WRPERR)
-static bool flash_wait(void)
-{
-    uint32_t n = 40000000u;
-    while (FLASH->SR & FLASH_SR_BSY) if (!--n) return false;
-    bool ok = !(FLASH->SR & FLASH_ERR);
-    FLASH->SR = FLASH_ERR | FLASH_SR_EOP;
-    return ok;
-}
-
 bool hal_flash_erase(int bank)
 {
-    flash_unlock();
-    IWDG->KR = 0xAAAAu;
-    flash_wait();
-    FLASH->CR = FLASH_CR_PSIZE_1 | FLASH_CR_SER | (k_sector_num[bank & 1] << FLASH_CR_SNB_Pos);
-    FLASH->CR |= FLASH_CR_STRT;
-    bool ok = flash_wait();
-    FLASH->CR = FLASH_CR_LOCK;
-    /* the instruction / data caches may hold old flash contents */
-    FLASH->ACR &= ~(FLASH_ACR_ICEN | FLASH_ACR_DCEN);
-    FLASH->ACR |= FLASH_ACR_ICRST | FLASH_ACR_DCRST;
-    FLASH->ACR &= ~(FLASH_ACR_ICRST | FLASH_ACR_DCRST);
-    FLASH->ACR |= FLASH_ACR_ICEN | FLASH_ACR_DCEN;
-    IWDG->KR = 0xAAAAu;
+    FLASH_EraseInitTypeDef e = {0};
+    uint32_t bad_sector = 0;
+    e.TypeErase = FLASH_TYPEERASE_SECTORS;
+    e.Sector = k_sector_num[bank & 1];
+    e.NbSectors = 1;
+    e.VoltageRange = FLASH_VOLTAGE_RANGE_3;          /* 2.7..3.6 V: 32-bit parallelism */
+    HAL_IWDG_Refresh(&s_iwdg);
+    (void)HAL_FLASH_Unlock();
+    bool ok = HAL_FLASHEx_Erase(&e, &bad_sector) == HAL_OK;
+    (void)HAL_FLASH_Lock();
+    HAL_IWDG_Refresh(&s_iwdg);
     return ok;
 }
 
@@ -221,33 +283,29 @@ bool hal_flash_write(int bank, uint32_t off, const void *data, uint32_t len)
 {
     if ((len & 3u) || off + len > FLASH_BANK_SIZE) return false;
     const uint32_t *src = (const uint32_t *)data;
-    volatile uint32_t *dst = (volatile uint32_t *)(k_sector_addr[bank & 1] + off);
+    uint32_t dst = k_sector_addr[bank & 1] + off;
     bool ok = true;
-    flash_unlock();
-    for (uint32_t i = 0; i < len / 4u; i++) {      /* 32-bit programming, VDD 2.7..3.6 V */
-        flash_wait();
-        FLASH->CR = FLASH_CR_PSIZE_1 | FLASH_CR_PG;
-        dst[i] = src[i];
-        ok &= flash_wait();
-        if (dst[i] != src[i]) ok = false;
+    (void)HAL_FLASH_Unlock();
+    for (uint32_t i = 0; i < len / 4u; i++) {        /* 32-bit programming, VDD 2.7..3.6 V */
+        uint32_t a = dst + 4u * i;
+        if (HAL_FLASH_Program(FLASH_TYPEPROGRAM_WORD, a, src[i]) != HAL_OK) ok = false;
+        if (*(volatile const uint32_t *)a != src[i]) ok = false;
     }
-    FLASH->CR = FLASH_CR_LOCK;
+    (void)HAL_FLASH_Lock();
     return ok;
 }
 
 /* ---------------------------------------------------------- watchdog */
-void hal_watchdog_kick(void) { IWDG->KR = 0xAAAAu; }
+void hal_watchdog_kick(void) { HAL_IWDG_Refresh(&s_iwdg); }
 
 static void iwdg_init(void)
 {
     /* LSI 17..47 kHz (DS9405). /64, reload 4000 -> 5.4 .. 15 s (8 s typical):
      * longer than the worst-case 128 KB sector erase. */
-    IWDG->KR = 0xCCCCu;
-    IWDG->KR = 0x5555u;
-    IWDG->PR = 4u;
-    IWDG->RLR = 4000u;
-    while (IWDG->SR) {}
-    IWDG->KR = 0xAAAAu;
+    s_iwdg.Instance = IWDG;
+    s_iwdg.Init.Prescaler = IWDG_PRESCALER_64;
+    s_iwdg.Init.Reload = 4000u;
+    (void)HAL_IWDG_Init(&s_iwdg);
 }
 
 static uint32_t s_reset_cause;
@@ -256,15 +314,22 @@ const char *hal_board_name(void) { return "STM32F429 (BG-F429)"; }
 
 void hal_init(void)
 {
-    uint32_t csr = RCC->CSR;
-    s_reset_cause = ((csr & RCC_CSR_IWDGRSTF) ? 1u : 0u) | ((csr & RCC_CSR_PORRSTF) ? 2u : 0u) |
-                    ((csr & RCC_CSR_PINRSTF) ? 4u : 0u) | ((csr & RCC_CSR_BORRSTF) ? 8u : 0u);
-    RCC->CSR |= RCC_CSR_RMVF;
+    s_reset_cause = (__HAL_RCC_GET_FLAG(RCC_FLAG_IWDGRST) ? 1u : 0u) |
+                    (__HAL_RCC_GET_FLAG(RCC_FLAG_PORRST) ? 2u : 0u) |
+                    (__HAL_RCC_GET_FLAG(RCC_FLAG_PINRST) ? 4u : 0u) |
+                    (__HAL_RCC_GET_FLAG(RCC_FLAG_BORRST) ? 8u : 0u);
+    __HAL_RCC_CLEAR_RESET_FLAGS();
 
-    RCC->AHB1ENR |= RCC_AHB1ENR_GPIOAEN | RCC_AHB1ENR_GPIOBEN | RCC_AHB1ENR_GPIOCEN;
-    RCC->APB2ENR |= RCC_APB2ENR_ADC1EN | RCC_APB2ENR_USART1EN | RCC_APB2ENR_SYSCFGEN;
-    RCC->APB1ENR |= RCC_APB1ENR_I2C1EN;
-    __DSB();
+    (void)HAL_Init();               /* caches + prefetch, NVIC grouping, SysTick 1 ms (priority 1) */
+    clock_init();
+
+    __HAL_RCC_GPIOA_CLK_ENABLE();
+    __HAL_RCC_GPIOB_CLK_ENABLE();
+    __HAL_RCC_GPIOC_CLK_ENABLE();
+    __HAL_RCC_SYSCFG_CLK_ENABLE();
+    __HAL_RCC_ADC1_CLK_ENABLE();
+    __HAL_RCC_USART1_CLK_ENABLE();
+    __HAL_RCC_I2C1_CLK_ENABLE();
 
     pin_write(GPIOB, PIN_CHG_EN, false);
     pin_write(GPIOB, PIN_LOAD_EN, false);
@@ -272,43 +337,32 @@ void hal_init(void)
     pin_write(GPIOB, PIN_LED_RED, false);
     pin_write(GPIOB, PIN_LED_GREEN, false);
     pin_write(GPIOC, PIN_LED_HEART, true);
-    gpio_cfg(GPIOB, PIN_CHG_EN, M_OUT, 0, 0, 0);
-    gpio_cfg(GPIOB, PIN_LOAD_EN, M_OUT, 0, 0, 0);
-    gpio_cfg(GPIOB, PIN_BUZZER, M_OUT, 0, 0, 0);
-    gpio_cfg(GPIOB, PIN_LED_RED, M_OUT, 0, 0, 0);
-    gpio_cfg(GPIOB, PIN_LED_GREEN, M_OUT, 0, 0, 0);
-    gpio_cfg(GPIOC, PIN_LED_HEART, M_OUT, 0, 0, 0);
+    gpio_init(GPIOB, PINMASK(PIN_CHG_EN) | PINMASK(PIN_LOAD_EN) | PINMASK(PIN_BUZZER) |
+                     PINMASK(PIN_LED_RED) | PINMASK(PIN_LED_GREEN), GPIO_MODE_OUTPUT_PP, GPIO_NOPULL, 0);
+    gpio_init(GPIOC, PINMASK(PIN_LED_HEART), GPIO_MODE_OUTPUT_PP, GPIO_NOPULL, 0);
 
-    for (unsigned p = 0; p <= 5; p++) gpio_cfg(GPIOA, p, M_AN, 0, 0, 0);
-    gpio_cfg(GPIOA, PIN_BUTTON, M_IN, 1, 0, 0);
-    gpio_cfg(GPIOA, PIN_SHOCK, M_IN, 1, 0, 0);
+    gpio_init(GPIOA, GPIO_PIN_0 | GPIO_PIN_1 | GPIO_PIN_2 | GPIO_PIN_3 | GPIO_PIN_4 | GPIO_PIN_5,
+              GPIO_MODE_ANALOG, GPIO_NOPULL, 0);
+    gpio_init(GPIOA, PINMASK(PIN_BUTTON), GPIO_MODE_INPUT, GPIO_PULLUP, 0);
     /* DIP pins: PA15, PB3, PB4 leave their JTAG function when set to input
      * (SWD on PA13/PA14 stays available) */
     for (int i = 0; i < 10; i++)
-        gpio_cfg(k_dip_port[i] ? GPIOB : GPIOA, k_dip_pin[i], M_IN, 1, 0, 0);
+        gpio_init(k_dip_port[i] ? GPIOB : GPIOA, PINMASK(k_dip_pin[i]), GPIO_MODE_INPUT, GPIO_PULLUP, 0);
 
-    /* USART1 PA9/PA10, AF7. BRR = 16 MHz / 115200 = 138.9 -> 139 (0.08 % error) */
-    gpio_cfg(GPIOA, 9, M_AF, 0, 0, 7);
-    gpio_cfg(GPIOA, 10, M_AF, 1, 0, 7);
-    USART1->BRR = 139;
-    USART1->CR1 = USART_CR1_UE | USART_CR1_TE | USART_CR1_RE | USART_CR1_RXNEIE;
-    NVIC_SetPriority(USART1_IRQn, 2);
-    NVIC_EnableIRQ(USART1_IRQn);
+    /* USART1 PA9/PA10, AF7 */
+    gpio_init(GPIOA, GPIO_PIN_9, GPIO_MODE_AF_PP, GPIO_NOPULL, GPIO_AF7_USART1);
+    gpio_init(GPIOA, GPIO_PIN_10, GPIO_MODE_AF_PP, GPIO_PULLUP, GPIO_AF7_USART1);
+    uart_init();
 
     /* I2C1 PB6/PB7, AF4, open drain */
-    gpio_cfg(GPIOB, 6, M_AF, 0, 1, 4);
-    gpio_cfg(GPIOB, 7, M_AF, 0, 1, 4);
-    i2c_hw_init();
+    gpio_init(GPIOB, GPIO_PIN_6 | GPIO_PIN_7, GPIO_MODE_AF_OD, GPIO_NOPULL, GPIO_AF4_I2C1);
+    i2c_setup();
 
-    /* EXTI7 <- PA7 (SYSCFG_EXTICR2 bits 15:12 = 0000) */
-    SYSCFG->EXTICR[1] &= ~SYSCFG_EXTICR2_EXTI7;
-    EXTI->FTSR |= 1u << PIN_SHOCK;
-    EXTI->IMR  |= 1u << PIN_SHOCK;
-    NVIC_SetPriority(EXTI9_5_IRQn, 3);
-    NVIC_EnableIRQ(EXTI9_5_IRQn);
+    /* EXTI7 <- PA7, falling edge, pull-up */
+    gpio_init(GPIOA, PINMASK(PIN_SHOCK), GPIO_MODE_IT_FALLING, GPIO_PULLUP, 0);
+    HAL_NVIC_SetPriority(EXTI9_5_IRQn, 3, 0);
+    HAL_NVIC_EnableIRQ(EXTI9_5_IRQn);
 
     adc_init();
-    SysTick_Config(16000u);
-    NVIC_SetPriority(SysTick_IRQn, 1);
     iwdg_init();
 }

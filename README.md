@@ -128,9 +128,9 @@ The danger checks and their limits:
 
 | ID | Requirement | How it is met | Check |
 |---|---|---|---|
-| PRJ-1 | STM32F103 or STM32F429 | One code base with two register-level ports and the same pin map | Both build. Not run on hardware. |
-| PRJ-2 | Low budget, few resources | About 35–45 USD of parts per unit on the carrier PCB (plus a one-off 20–40 USD for 5 boards), or about 28–30 USD on perfboard. Firmware uses 26 KB flash and 1.1 KB RAM (fits a 64 KB Blue Pill). Integer-only code, no RTOS, no malloc. | Measured (build) |
-| PRJ-3 | Fully offline | No ST HAL or CubeMX. CMSIS headers are vendored. The offline kit script fetches Keil packs and the Python wheels once. | Kit script tested |
+| PRJ-1 | STM32F103 or STM32F429 | One code base with two ports written with ST's HAL, and the same pin map | Both build. Not run on hardware. |
+| PRJ-2 | Low budget, few resources | About 35–45 USD of parts per unit on the carrier PCB (plus a one-off 20–40 USD for 5 boards), or about 28–30 USD on perfboard. Firmware uses 35 KB flash and 1.4 KB RAM with the ST HAL (fits a 64 KB Blue Pill). Integer-only code, no RTOS, no malloc. | Measured (build) |
+| PRJ-3 | Fully offline | ST HAL and CMSIS headers are vendored (no CubeMX, no download). The offline kit script fetches Keil packs and the Python wheels once. | Kit script tested |
 | PRJ-4 | Rich documents and code explanations | 9 chapters (about 1,900 lines) plus commented source | Done |
 | PRJ-5 | Real documents, not links | 22 original PDFs in `docs/datasheets` (the 5 STM32 manuals are not included: download from st.com), with page references in `FACTS.md` | Done |
 | PRJ-6 | Say what is unconfirmed | [docs/07_unconfirmed.md](docs/07_unconfirmed.md) | Done |
@@ -216,7 +216,7 @@ What it does **not** do (by design):
 | Part | State |
 |---|---|
 | Protection logic | complete; **472 PC tests pass**; safety rule "switch never on while a fault is active" checked at every simulated step |
-| Firmware images | compile and link for STM32F103C8 (26 KB flash, 1.1 KB RAM) and STM32F429 |
+| Firmware images | compile and link for STM32F103C8 (35 KB flash, 1.4 KB RAM) and STM32F429, ST HAL ports |
 | Keil project | generated; device entries checked against the Keil packs; **not yet opened in µVision** |
 | Hardware | circuit and values documented; carrier PCB netlist for Altium Designer 15 generated and machine-checked; **not laid out, not built** |
 | Real hardware test | **not done**. See [docs/07_unconfirmed.md](docs/07_unconfirmed.md) |
@@ -228,8 +228,8 @@ What it does **not** do (by design):
 | `firmware/core` | portable protection engine, chemistry profiles, measurements, flash storage |
 | `firmware/app` | main loop, serial console |
 | `firmware/drivers` | BME280, MPU-6050 |
-| `firmware/port` | STM32F103 and STM32F429 register-level drivers, startup, linker scripts |
-| `firmware/third_party/cmsis` | ARM / ST register headers (Apache-2.0) |
+| `firmware/port` | STM32F103 and STM32F429 ports written with ST HAL calls, HAL configuration, startup, linker scripts |
+| `firmware/third_party` | CMSIS and ST device headers (Apache-2.0), ST HAL drivers for F1 and F4 (BSD-3-Clause): [README](firmware/third_party/README.md) |
 | `keil` | µVision project + scatter files |
 | `tests/host` | PC tests with a battery simulator |
 | `tests/target` | cross-build script (zig) |
@@ -255,6 +255,7 @@ Both PowerShell scripts need Python with the `ziglang` package. Set
 ## Licence
 
 Project files: MIT (add a LICENSE file if you publish it). CMSIS headers and
-ST startup files: Apache-2.0 (their licence files are in
-`firmware/third_party/cmsis`). Datasheets in `docs/datasheets` are the
+ST startup / system files: Apache-2.0 (their licence files are in
+`firmware/third_party/cmsis`). ST HAL drivers: BSD-3-Clause (licence files in
+`firmware/third_party/stm32f1xx_hal_driver` and `stm32f4xx_hal_driver`). Datasheets in `docs/datasheets` are the
 property of their publishers and are included for offline reference only.

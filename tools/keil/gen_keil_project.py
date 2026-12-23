@@ -10,9 +10,12 @@ Two targets, one per MCU:
               device in Options > Device; the code needs sectors 10 and 11)
 
 Compiler: ARM Compiler 6 (armclang), MicroLIB, -O2 (Optim 3), C11.
-No RTE components: the CMSIS headers and ST's startup files are in
-firmware/third_party/cmsis (vendored, Apache-2.0), so the project builds the
-same on a PC that has only the device pack for the debugger / flash download.
+No RTE components: the CMSIS headers, ST's startup and system files
+(firmware/third_party/cmsis, Apache-2.0) and ST's HAL drivers
+(firmware/third_party/stm32f1xx_hal_driver / stm32f4xx_hal_driver, BSD-3-Clause)
+are vendored, so the project builds the same on a PC that has only the device
+pack for the debugger / flash download. The HAL sources are in the ST_HAL group;
+each port's stm32f*xx_hal_conf.h enables only the modules the firmware uses.
 Stack size for Keil builds is set in the startup .s files (Stack_Size).
 
 Device entries checked against the pack description files:
@@ -35,7 +38,9 @@ F103 = dict(
     flash=0x10000, sram=0x5000, algo='STM32F10x_128', algo_dir='Flash', svd='SVD\\STM32F103xx.svd', dlg='-pCM3',
     sct='BatteryGuardian_F103.sct', hal='firmware/port/stm32f1/hal_stm32f1.c',
     startup='firmware/third_party/cmsis/Device/ST/STM32F1xx/Source/startup_stm32f103xb.s',
-    dev_inc='firmware/third_party/cmsis/Device/ST/STM32F1xx/Include')
+    dev_inc='firmware/third_party/cmsis/Device/ST/STM32F1xx/Include',
+    port_dir='firmware/port/stm32f1', hal_drv='firmware/third_party/stm32f1xx_hal_driver',
+    system='firmware/third_party/cmsis/Device/ST/STM32F1xx/Source/system_stm32f1xx.c')
 F429 = dict(
     name='BG_F429', device='STM32F429ZITx', define='STM32F429xx',
     pack='Keil.STM32F4xx_DFP.2.17.1',
@@ -43,7 +48,9 @@ F429 = dict(
     flash=0x200000, sram=0x30000, algo='STM32F4xx_2048', algo_dir='CMSIS\\Flash', svd='CMSIS\\SVD\\STM32F429.svd', dlg='-pCM4',
     sct='BatteryGuardian_F429.sct', hal='firmware/port/stm32f4/hal_stm32f4.c',
     startup='firmware/third_party/cmsis/Device/ST/STM32F4xx/Source/startup_stm32f429xx.s',
-    dev_inc='firmware/third_party/cmsis/Device/ST/STM32F4xx/Include')
+    dev_inc='firmware/third_party/cmsis/Device/ST/STM32F4xx/Include',
+    port_dir='firmware/port/stm32f4', hal_drv='firmware/third_party/stm32f4xx_hal_driver',
+    system='firmware/third_party/cmsis/Device/ST/STM32F4xx/Source/system_stm32f4xx.c')
 TARGETS = [F103, F429]
 
 COMMON = ['firmware/core', 'firmware/drivers', 'firmware/app']
@@ -77,6 +84,11 @@ def groups_xml(c):
     out.append('        <Group>\n          <GroupName>port</GroupName>\n          <Files>')
     out.append(file_xml(c['hal'], 1))
     out.append(file_xml(c['startup'], 2))
+    out.append(file_xml(c['system'], 1))
+    out.append('          </Files>\n        </Group>')
+    src = os.path.join(ROOT, c['hal_drv'], 'Src')
+    out.append('        <Group>\n          <GroupName>ST_HAL</GroupName>\n          <Files>')
+    out += [file_xml(c['hal_drv'] + '/Src/' + f, 1) for f in sorted(os.listdir(src)) if f.endswith('.c')]
     out.append('          </Files>\n        </Group>')
     out.append('        <Group>\n          <GroupName>docs</GroupName>\n          <Files>')
     out.append(file_xml('docs/06_keil_and_offline_build.md', 5))
@@ -85,7 +97,7 @@ def groups_xml(c):
 
 
 def target_xml(name, c):
-    defines = c['define']
+    defines = c['define'] + ',USE_HAL_DRIVER'
     DEVICE = c['device']
     return f'''    <Target>
       <TargetName>{name}</TargetName>
@@ -287,7 +299,8 @@ def main():
         x = x.replace('<IncludePath>' + escape(';'.join(rel(p) for p in []) ) + '</IncludePath>', '')
         x = x.replace('{INC}', '')
         x = x.replace('<IncludePath>' , '<IncludePath>', 1)
-        tx.append(x.replace('@@INC@@', escape(inc + ';' + rel(c['dev_inc']))))
+        tx.append(x.replace('@@INC@@', escape(';'.join([inc, rel(c['dev_inc']), rel(c['port_dir']),
+                                                          rel(c['hal_drv'] + '/Inc')]))))
     xml = ('<?xml version="1.0" encoding="UTF-8" standalone="no" ?>\n'
            '<Project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
            'xsi:noNamespaceSchemaLocation="project_projx.xsd">\n'

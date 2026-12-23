@@ -126,9 +126,9 @@
 
 | ID | 需求 | 实现方式 | 验证 |
 |---|---|---|---|
-| PRJ-1 | STM32F103 或 STM32F429 | 一套代码，两个寄存器级移植层，引脚映射相同 | 两者均可编译。未在硬件上运行。 |
-| PRJ-2 | 低预算、少资源 | 使用载板 PCB 时每台零件约 35–45 USD（另加一次性的 5 块板 20–40 USD），使用洞洞板约 28–30 USD。固件占用 26 KB flash 和 1.1 KB RAM（可装入 64 KB 的 Blue Pill）。纯整数代码，无 RTOS，无 malloc。 | 已测量（编译结果） |
-| PRJ-3 | 完全离线 | 不使用 ST HAL 或 CubeMX。CMSIS 头文件随项目附带。离线工具包脚本一次性下载 Keil pack 和 Python wheel。 | 工具包脚本已测试 |
+| PRJ-1 | STM32F103 或 STM32F429 | 一套代码，两个用 ST HAL 编写的移植层，引脚映射相同 | 两者均可编译。未在硬件上运行。 |
+| PRJ-2 | 低预算、少资源 | 使用载板 PCB 时每台零件约 35–45 USD（另加一次性的 5 块板 20–40 USD），使用洞洞板约 28–30 USD。使用 ST HAL 后固件占用 35 KB flash 和 1.4 KB RAM（可装入 64 KB 的 Blue Pill）。纯整数代码，无 RTOS，无 malloc。 | 已测量（编译结果） |
+| PRJ-3 | 完全离线 | ST HAL 和 CMSIS 头文件随项目附带（不需要 CubeMX，也不需要下载）。离线工具包脚本一次性下载 Keil pack 和 Python wheel。 | 工具包脚本已测试 |
 | PRJ-4 | 丰富的文档和代码讲解 | 9 个章节（约 1,900 行）加带注释的源代码 | 已完成 |
 | PRJ-5 | 提供真实文档而非链接 | `docs/datasheets` 中有 22 份原版 PDF（5 份 STM32 手册未包含，请从 st.com 下载），`FACTS.md` 中给出页码引用 | 已完成 |
 | PRJ-6 | 说明哪些内容未确认 | [docs/07_unconfirmed.zh-CN.md](docs/07_unconfirmed.zh-CN.md) | 已完成 |
@@ -214,7 +214,7 @@ Keil MDK、CubeProgrammer 和 ST-Link 驱动需要登录或填写网页表单，
 | 部分 | 状态 |
 |---|---|
 | 保护逻辑 | 已完成；**472 项 PC 测试通过**；安全规则“故障存在时开关绝不导通”在每个模拟步骤都进行了检查 |
-| 固件映像 | 可为 STM32F103C8（26 KB flash、1.1 KB RAM）和 STM32F429 编译并链接 |
+| 固件映像 | 可为 STM32F103C8（35 KB flash、1.4 KB RAM）和 STM32F429 编译并链接，移植层使用 ST HAL |
 | Keil 工程 | 已生成；器件条目已对照 Keil pack 检查；**尚未在 µVision 中打开** |
 | 硬件 | 电路和参数已写入文档；已生成并经机器检查 Altium Designer 15 用的载板 PCB 网表；**尚未布板，尚未制作** |
 | 真实硬件测试 | **尚未进行**。见 [docs/07_unconfirmed.zh-CN.md](docs/07_unconfirmed.zh-CN.md) |
@@ -226,8 +226,8 @@ Keil MDK、CubeProgrammer 和 ST-Link 驱动需要登录或填写网页表单，
 | `firmware/core` | 可移植的保护引擎、化学体系配置、测量、flash 存储 |
 | `firmware/app` | 主循环、串口控制台 |
 | `firmware/drivers` | BME280、MPU-6050 |
-| `firmware/port` | STM32F103 和 STM32F429 寄存器级驱动、启动文件、链接脚本 |
-| `firmware/third_party/cmsis` | ARM / ST 寄存器头文件（Apache-2.0） |
+| `firmware/port` | 用 ST HAL 调用编写的 STM32F103 和 STM32F429 移植层、HAL 配置、启动文件、链接脚本 |
+| `firmware/third_party` | CMSIS 和 ST 器件头文件（Apache-2.0）、F1 和 F4 的 ST HAL 驱动（BSD-3-Clause）：[README](firmware/third_party/README.zh-CN.md) |
 | `keil` | µVision 工程 + scatter 文件 |
 | `tests/host` | 带电池模拟器的 PC 测试 |
 | `tests/target` | 交叉编译脚本（zig） |
@@ -253,6 +253,7 @@ powershell -ExecutionPolicy Bypass -File tools\offline\fetch_offline_kit.ps1   #
 ## 许可证
 
 项目文件：MIT（如果发布，请添加 LICENSE 文件）。CMSIS 头文件和
-ST 启动文件：Apache-2.0（其许可证文件位于
-`firmware/third_party/cmsis`）。`docs/datasheets` 中的数据手册归
+ST 启动 / system 文件：Apache-2.0（其许可证文件位于
+`firmware/third_party/cmsis`）。ST HAL 驱动：BSD-3-Clause（许可证文件位于
+`firmware/third_party/stm32f1xx_hal_driver` 和 `stm32f4xx_hal_driver`）。`docs/datasheets` 中的数据手册归
 各自的出版方所有，仅为离线参考而附带。

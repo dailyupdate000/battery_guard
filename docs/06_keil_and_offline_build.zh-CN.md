@@ -45,10 +45,12 @@ powershell -ExecutionPolicy Bypass -File tools\offline\fetch_offline_kit.ps1
 
 工程的设置方式（由 `tools\keil\gen_keil_project.py` 生成）：
 - ARM Compiler 6、MicroLIB、-O2、C11。
-- 源文件组：core、drivers、app、port（`hal_stm32f1.c` + ST 的汇编
-  启动文件）。
-- 不使用 RTE 组件。CMSIS 头文件和启动文件来自
-  `firmware\third_party\cmsis`，因此不依赖互联网。
+- 源文件组：core、drivers、app、port（`hal_stm32f1.c`、ST 的汇编启动文件
+  和 ST 的 `system_stm32f1xx.c`）以及 ST_HAL（固件用到的 ST HAL 模块）。
+- 宏定义：`STM32F103xB`（或 `STM32F429xx`）和 `USE_HAL_DRIVER`。
+- 不使用 RTE 组件。CMSIS 头文件、启动文件和 ST HAL 都来自
+  `firmware\third_party`，因此不依赖互联网。不要再通过 Keil RTE 添加 HAL：
+  会与随项目附带的副本冲突。
 - 栈大小在启动文件中设置（`Stack_Size`）：2 KB（F103）、
   4 KB（F429）。
 - scatter 文件 `keil\BatteryGuardian_F103.sct` / `_F429.sct` 保留
@@ -78,8 +80,8 @@ powershell -ExecutionPolicy Bypass -File tests\target\build_fw.ps1
 开发 PC 上的输出（2026-12-22）：
 
 ```
-battery_guardian_f103.elf: flash 26212 B of 61440 (43 %), RAM 1080 B of 20480 (5 %) + stack
-battery_guardian_f429.elf: flash 26760 B of 786432 (3 %), RAM 1080 B of 196608 (1 %) + stack
+battery_guardian_f103.elf: flash 35544 B of 61440 (58 %), RAM 1364 B of 20480 (7 %) + stack
+battery_guardian_f429.elf: flash 34904 B of 786432 (4 %), RAM 1380 B of 196608 (1 %) + stack
 ```
 
 已在 `.bin` 中检查了向量表：

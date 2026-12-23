@@ -45,10 +45,13 @@ All datasheets are already in `docs\datasheets\`.
 
 How the project is set up (`tools\keil\gen_keil_project.py` writes it):
 - ARM Compiler 6, MicroLIB, -O2, C11.
-- Source groups: core, drivers, app, port (`hal_stm32f1.c` + ST's assembler
-  startup file).
-- No RTE components. The CMSIS headers and startup files come from
-  `firmware\third_party\cmsis`, so nothing depends on the internet.
+- Source groups: core, drivers, app, port (`hal_stm32f1.c`, ST's assembler
+  startup file and ST's `system_stm32f1xx.c`) and ST_HAL (the ST HAL modules
+  the firmware uses).
+- Defines: `STM32F103xB` (or `STM32F429xx`) and `USE_HAL_DRIVER`.
+- No RTE components. The CMSIS headers, startup files and the ST HAL come
+  from `firmware\third_party`, so nothing depends on the internet. Do not
+  add the HAL again through the Keil RTE: the vendored copy would clash.
 - The stack size is set in the startup file (`Stack_Size`): 2 KB (F103),
   4 KB (F429).
 - The scatter files `keil\BatteryGuardian_F103.sct` / `_F429.sct` keep the
@@ -78,8 +81,8 @@ powershell -ExecutionPolicy Bypass -File tests\target\build_fw.ps1
 Output on the development PC (2026-12-22):
 
 ```
-battery_guardian_f103.elf: flash 26212 B of 61440 (43 %), RAM 1080 B of 20480 (5 %) + stack
-battery_guardian_f429.elf: flash 26760 B of 786432 (3 %), RAM 1080 B of 196608 (1 %) + stack
+battery_guardian_f103.elf: flash 35544 B of 61440 (58 %), RAM 1364 B of 20480 (7 %) + stack
+battery_guardian_f429.elf: flash 34904 B of 786432 (4 %), RAM 1380 B of 196608 (1 %) + stack
 ```
 
 The vector table was checked in the `.bin`:
