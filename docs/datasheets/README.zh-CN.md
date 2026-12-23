@@ -14,13 +14,15 @@
 
 ## 微控制器
 
+**下面 5 份 STMicroelectronics 文档未包含在本仓库中。** 如需离线使用，请按文档编号（DS5319、RM0008、PM0075、DS9405、RM0090）从 st.com 免费下载，并按表中的文件名保存到此文件夹。`FACTS.md` 中的页码对应表中所列的版本。
+
 | 文件 | 页数 | 内容 | 发布者 / 文档编号 / 版本 | 来源 |
 |---|---|---|---|---|
-| `STM32F103C8_datasheet.pdf` | 114 | STM32F103x8/xB 中等容量产品数据手册（电气特性、ADC、时钟、闪存） | STMicroelectronics DS5319 Rev 20 | Manufacturer（st.com） |
-| `RM0008_STM32F103_reference_manual.pdf` | 1136 | STM32F101/102/103/105/107 参考手册（寄存器） | STMicroelectronics RM0008 Rev 21 | Manufacturer（st.com） |
-| `PM0075_STM32F10x_flash_programming.pdf` | 31 | STM32F10xxx 闪存编程手册（密钥、编程/擦除） | STMicroelectronics PM0075, Doc ID 17863 Rev 2 (August 2012) | Manufacturer（st.com） |
-| `STM32F429_datasheet.pdf` | 240 | STM32F427/429 数据手册 | STMicroelectronics DS9405 Rev 14 | 复制自 `stm32-audio-buddy/docs/datasheets/STM32F429VI_datasheet.pdf`（原始来源 st.com） |
-| `RM0090_STM32F429_reference_manual.pdf` | 1743 | STM32F405/407/415/417/427/429/437/439 参考手册 | STMicroelectronics RM0090 Rev 23 | 复制自 `stm32-audio-buddy/docs/datasheets/RM0090_STM32F407_reference_manual.pdf` |
+| `STM32F103C8_datasheet.pdf` （未包含） | 114 | STM32F103x8/xB 中等容量产品数据手册（电气特性、ADC、时钟、闪存） | STMicroelectronics DS5319 Rev 20 | 未包含：请从 st.com 下载 |
+| `RM0008_STM32F103_reference_manual.pdf` （未包含） | 1136 | STM32F101/102/103/105/107 参考手册（寄存器） | STMicroelectronics RM0008 Rev 21 | 未包含：请从 st.com 下载 |
+| `PM0075_STM32F10x_flash_programming.pdf` （未包含） | 31 | STM32F10xxx 闪存编程手册（密钥、编程/擦除） | STMicroelectronics PM0075, Doc ID 17863 Rev 2 (August 2012) | 未包含：请从 st.com 下载 |
+| `STM32F429_datasheet.pdf` （未包含） | 240 | STM32F427/429 数据手册 | STMicroelectronics DS9405 Rev 14 | 未包含：请从 st.com 下载 |
+| `RM0090_STM32F429_reference_manual.pdf` （未包含） | 1743 | STM32F405/407/415/417/427/429/437/439 参考手册 | STMicroelectronics RM0090 Rev 23 | 未包含：请从 st.com 下载 |
 
 ## 传感器
 

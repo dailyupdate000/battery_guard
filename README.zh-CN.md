@@ -130,7 +130,7 @@
 | PRJ-2 | 低预算、少资源 | 使用载板 PCB 时每台零件约 35–45 USD（另加一次性的 5 块板 20–40 USD），使用洞洞板约 28–30 USD。固件占用 26 KB flash 和 1.1 KB RAM（可装入 64 KB 的 Blue Pill）。纯整数代码，无 RTOS，无 malloc。 | 已测量（编译结果） |
 | PRJ-3 | 完全离线 | 不使用 ST HAL 或 CubeMX。CMSIS 头文件随项目附带。离线工具包脚本一次性下载 Keil pack 和 Python wheel。 | 工具包脚本已测试 |
 | PRJ-4 | 丰富的文档和代码讲解 | 9 个章节（约 1,900 行）加带注释的源代码 | 已完成 |
-| PRJ-5 | 提供真实文档而非链接 | `docs/datasheets` 中有 27 份原版 PDF，`FACTS.md` 中给出页码引用 | 已完成 |
+| PRJ-5 | 提供真实文档而非链接 | `docs/datasheets` 中有 22 份原版 PDF（5 份 STM32 手册未包含，请从 st.com 下载），`FACTS.md` 中给出页码引用 | 已完成 |
 | PRJ-6 | 说明哪些内容未确认 | [docs/07_unconfirmed.zh-CN.md](docs/07_unconfirmed.zh-CN.md) | 已完成 |
 
 ## 所需物品
@@ -232,7 +232,7 @@ Keil MDK、CubeProgrammer 和 ST-Link 驱动需要登录或填写网页表单，
 | `tests/host` | 带电池模拟器的 PC 测试 |
 | `tests/target` | 交叉编译脚本（zig） |
 | `hardware` | 物料清单、引脚映射、**`altium/`：Altium Designer 15 用的载板 PCB 资料包**（网表、板框 DXF、封装、规则、布局指南） |
-| `docs` | 9 个章节、`images/`（10 张电路、接线和状态图 + 3 张外观示意图）+ `datasheets/`（27 份原版 PDF，带页码引用的 FACTS.md） |
+| `docs` | 9 个章节、`images/`（10 张电路、接线和状态图 + 3 张外观示意图）+ `datasheets/`（22 份原版 PDF，带页码引用的 FACTS.md） |
 | `tools` | PCB 生成器（`gen_altium.py`）、图纸生成器（`gen_diagrams.py`、`gen_appearance.py`）、NTC 表生成器、ELF 大小统计工具、Keil 工程生成器、离线工具包下载器 |
 
 ## 快捷命令

@@ -14,13 +14,15 @@ but the copy may not be the latest revision.
 
 ## Microcontrollers
 
+**The five STMicroelectronics documents below are not included in this repository.** Download them free from st.com by their document number (DS5319, RM0008, PM0075, DS9405, RM0090) and save them here under the file names shown, if you want them offline. The page numbers in `FACTS.md` refer to the revisions listed.
+
 | File | Pages | What it is | Publisher / document no. / revision | Source |
 |---|---|---|---|---|
-| `STM32F103C8_datasheet.pdf` | 114 | STM32F103x8/xB medium-density datasheet (electrical, ADC, clocks, flash) | STMicroelectronics DS5319 Rev 20 | Manufacturer (st.com) |
-| `RM0008_STM32F103_reference_manual.pdf` | 1136 | STM32F101/102/103/105/107 reference manual (registers) | STMicroelectronics RM0008 Rev 21 | Manufacturer (st.com) |
-| `PM0075_STM32F10x_flash_programming.pdf` | 31 | STM32F10xxx flash programming manual (keys, program/erase) | STMicroelectronics PM0075, Doc ID 17863 Rev 2 (August 2012) | Manufacturer (st.com) |
-| `STM32F429_datasheet.pdf` | 240 | STM32F427/429 datasheet | STMicroelectronics DS9405 Rev 14 | Copied from `stm32-audio-buddy/docs/datasheets/STM32F429VI_datasheet.pdf` (originally st.com) |
-| `RM0090_STM32F429_reference_manual.pdf` | 1743 | STM32F405/407/415/417/427/429/437/439 reference manual | STMicroelectronics RM0090 Rev 23 | Copied from `stm32-audio-buddy/docs/datasheets/RM0090_STM32F407_reference_manual.pdf` |
+| `STM32F103C8_datasheet.pdf` (not included) | 114 | STM32F103x8/xB medium-density datasheet (electrical, ADC, clocks, flash) | STMicroelectronics DS5319 Rev 20 | Not included: download from st.com |
+| `RM0008_STM32F103_reference_manual.pdf` (not included) | 1136 | STM32F101/102/103/105/107 reference manual (registers) | STMicroelectronics RM0008 Rev 21 | Not included: download from st.com |
+| `PM0075_STM32F10x_flash_programming.pdf` (not included) | 31 | STM32F10xxx flash programming manual (keys, program/erase) | STMicroelectronics PM0075, Doc ID 17863 Rev 2 (August 2012) | Not included: download from st.com |
+| `STM32F429_datasheet.pdf` (not included) | 240 | STM32F427/429 datasheet | STMicroelectronics DS9405 Rev 14 | Not included: download from st.com |
+| `RM0090_STM32F429_reference_manual.pdf` (not included) | 1743 | STM32F405/407/415/417/427/429/437/439 reference manual | STMicroelectronics RM0090 Rev 23 | Not included: download from st.com |
 
 ## Sensors
 

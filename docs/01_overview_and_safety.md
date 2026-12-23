@@ -70,4 +70,4 @@ up or use it.
 | [07 Unconfirmed](07_unconfirmed.md) | everything not yet proven |
 | [09 Charger connection](09_charger_connection.md) | where it goes, wiring mistakes, which chargers work, ease of use, lid label, troubleshooting |
 | [08 Roadmap](08_roadmap.md) | possible next steps |
-| [datasheets/](datasheets/) | 27 original PDF documents + FACTS.md (values with page numbers) |
+| [datasheets/](datasheets/) | 22 original PDF documents (STM32 manuals: download from st.com) + FACTS.md (values with page numbers) |

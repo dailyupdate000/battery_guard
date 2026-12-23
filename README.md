@@ -132,7 +132,7 @@ The danger checks and their limits:
 | PRJ-2 | Low budget, few resources | About 35–45 USD of parts per unit on the carrier PCB (plus a one-off 20–40 USD for 5 boards), or about 28–30 USD on perfboard. Firmware uses 26 KB flash and 1.1 KB RAM (fits a 64 KB Blue Pill). Integer-only code, no RTOS, no malloc. | Measured (build) |
 | PRJ-3 | Fully offline | No ST HAL or CubeMX. CMSIS headers are vendored. The offline kit script fetches Keil packs and the Python wheels once. | Kit script tested |
 | PRJ-4 | Rich documents and code explanations | 9 chapters (about 1,900 lines) plus commented source | Done |
-| PRJ-5 | Real documents, not links | 27 original PDFs in `docs/datasheets`, with page references in `FACTS.md` | Done |
+| PRJ-5 | Real documents, not links | 22 original PDFs in `docs/datasheets` (the 5 STM32 manuals are not included: download from st.com), with page references in `FACTS.md` | Done |
 | PRJ-6 | Say what is unconfirmed | [docs/07_unconfirmed.md](docs/07_unconfirmed.md) | Done |
 
 ## What you need
@@ -234,7 +234,7 @@ What it does **not** do (by design):
 | `tests/host` | PC tests with a battery simulator |
 | `tests/target` | cross-build script (zig) |
 | `hardware` | bill of materials, pin map, **`altium/`: carrier PCB package for Altium Designer 15** (netlist, board DXF, footprints, rules, layout guide) |
-| `docs` | 9 chapters, `images/` (10 circuit, wiring and state drawings + 3 appearance illustrations) + `datasheets/` (27 original PDFs, FACTS.md with page references) |
+| `docs` | 9 chapters, `images/` (10 circuit, wiring and state drawings + 3 appearance illustrations) + `datasheets/` (22 original PDFs, FACTS.md with page references) |
 | `tools` | PCB generator (`gen_altium.py`), diagram generators (`gen_diagrams.py`, `gen_appearance.py`), NTC table generator, ELF size tool, Keil project generator, offline kit downloader |
 
 ## Quick commands
