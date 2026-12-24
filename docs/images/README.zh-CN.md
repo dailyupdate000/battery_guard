@@ -31,6 +31,7 @@ python tools\gen_appearance.py
 | [11_device_closed.svg](11_device_closed.svg) | 预期外观，关闭的外壳：面板标签、指示灯、按钮、电缆密封接头、透气阀（**示意图，非照片**） | [01](../01_overview_and_safety.zh-CN.md) |
 | [12_device_open.svg](12_device_open.svg) | 预期外观，取下盖板：载板 PCB、导线、BME280、硅胶干燥剂、进水探头（**示意图**） | [04](../04_hardware_guide.zh-CN.md) §6 |
 | [13_pcb_top.svg](13_pcb_top.svg) | 装配好的载板 PCB 俯视图，按比例（**示意图**） | [../../hardware/altium/README.zh-CN.md](../../hardware/altium/README.zh-CN.md) §6 |
+| [14_concept_overview.jpg](14_concept_overview.jpg) | 来自 `battery_guard_pictures.zip` 的概念总览图（**艺术示意图；图中的显示屏、按键面板和继电器在实际设计中并不存在**） | [../../README.zh-CN.md](../../README.zh-CN.md) |
 
 这些是第 04 章电路的说明性图纸，不是经过检查的
 PCB 原理图（[07](../07_unconfirmed.zh-CN.md) B20）。Blue Pill 图片展示的是

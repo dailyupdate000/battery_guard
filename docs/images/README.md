@@ -31,6 +31,7 @@ there, change it in the script too and run it again.
 | [11_device_closed.svg](11_device_closed.svg) | expected appearance, closed box: lid label, LEDs, button, glands, vent (**illustration, not a photo**) | [01](../01_overview_and_safety.md) |
 | [12_device_open.svg](12_device_open.svg) | expected appearance, lid removed: carrier PCB, cables, BME280, silica gel, water probe (**illustration**) | [04](../04_hardware_guide.md) §6 |
 | [13_pcb_top.svg](13_pcb_top.svg) | the assembled carrier PCB from above, to scale (**illustration**) | [../../hardware/altium/README.md](../../hardware/altium/README.md) §6 |
+| [14_concept_overview.jpg](14_concept_overview.jpg) | concept overview picture from `battery_guard_pictures.zip` (**artist's impression; shows a display, keypad and relay that the real design does not have**) | [../../README.md](../../README.md) |
 
 These are explanatory drawings of the circuit in chapter 04, not a checked
 PCB schematic ([07](../07_unconfirmed.md) B20). The Blue Pill picture shows

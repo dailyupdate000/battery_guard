@@ -20,6 +20,10 @@
 
 *预期成品外观示意图，根据设计绘制，并非实物照片：尚未制作样机。* 盒内布置：[12_device_open.svg](docs/images/12_device_open.svg)；装配好的 PCB：[13_pcb_top.svg](docs/images/13_pcb_top.svg)。
 
+![概念总览图](docs/images/14_concept_overview.jpg)
+
+*概念总览图（艺术示意图，来自 `battery_guard_pictures.zip`）。仅供示意，与实际设计不同：真实设备没有显示屏和按键面板，只有两个指示灯（红、绿）、一个按钮和一个拨码开关，并且用 MOSFET 而不是继电器来通断充电器。真实外观请以上面的图纸为准。*
+
 ![系统框图](docs/images/01_block_diagram.svg)
 
 电路图和接线图：[docs/images/](docs/images/README.zh-CN.md)。

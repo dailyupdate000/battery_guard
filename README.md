@@ -21,6 +21,10 @@ flooded / gel), NiMH and custom batteries from 1 cell up to about 100 V
 
 *Illustration of the expected finished device, drawn from the design. It is not a photo: no unit has been built yet.* Inside the box: [12_device_open.svg](docs/images/12_device_open.svg); the assembled PCB: [13_pcb_top.svg](docs/images/13_pcb_top.svg).
 
+![Concept overview picture](docs/images/14_concept_overview.jpg)
+
+*Concept overview picture (artist's impression, from `battery_guard_pictures.zip`). It is illustrative only and differs from the actual design: the real device has no display and no keypad, only two LEDs (red, green), one button and a DIP switch, and it switches the charger with MOSFETs, not a relay. For the real appearance use the drawings above.*
+
 ![Block diagram](docs/images/01_block_diagram.svg)
 
 Circuit diagrams and wiring pictures: [docs/images/](docs/images/README.md).
